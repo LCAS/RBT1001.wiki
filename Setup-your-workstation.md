@@ -18,7 +18,7 @@ The system configuration for writing and executing ROS code is already setup for
 3. Select "Open Folder in Container..."
 4. Select and Open the folder RBT1001
 
-The first time you perform this, it will download all the ROS system and dependencies; therefore, it will take quite some time. 
+The first time you perform this, it will download and compile the ROS system and all the dependencies; therefore, it will take quite some time. 
 
 ## 3. Connect to VNC (Graphical Interface)
 
