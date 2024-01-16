@@ -5,6 +5,9 @@ Introduction to Robotics workshops materials
 
 ### Week 1:
 #### Introduction to ROS (PC based)
+1. What is ROS and first concepts.
+2. How to interface with ROS from the command line.
+3. Write a simple publisher and subscriber node.
 
 ### Week 2:
 #### Design a robotic system in ROS (PC based)
