@@ -1,0 +1,40 @@
+# RBT1001
+Introduction to Robotics workshops materials
+
+## Syllabus
+
+### Week 1:
+#### Introduction to ROS (PC based)
+
+### Week 2:
+#### Design a robotic system in ROS (PC based)
+
+### Week 3:
+#### Direct and inverse kinematics (Paper based)
+
+### Week 4:
+#### Programming robots in ROS (PC based)
+
+### Week 5:
+#### Differential kinematics and Planning (Paper based)
+
+### Week 6:
+#### Programming and control of robotic manipulator: Programming industrial robot (Lab based)
+
+### Week 7:
+#### Design a control program for a robotic manipulator in different coordinate frames (Lab based)
+
+### Week 8:
+#### Robot simulation and programming (PC based)
+
+### Week 9:
+#### Robot dynamics (Paper based)
+
+### Week 10:
+#### Modelling dynamics of robotic manipulator (PC based)
+
+### Week 11:
+#### Workshop 11: Modelling and control mobile robot (PC based) / Modelling and control mobile robot (Lab based) 
+
+### Week 12:
+#### Course review (Paper based) / Modelling and control UAV (PC based)
