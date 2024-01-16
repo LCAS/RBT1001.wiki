@@ -4,7 +4,7 @@ Introduction to Robotics workshops materials
 ## Syllabus
 
 ### Week 1:
-#### Introduction to ROS (PC based)
+#### Introduction to ROS2 (PC based)
 1. What is ROS and first concepts.
 2. How to interface with ROS from the command line.
 3. Write a simple publisher and subscriber node.
