@@ -5,7 +5,7 @@
 
 ### Week 1:
 #### Introduction to ROS2 (PC based)
-1. What is ROS and first concepts.
+1. What is ROS and first concepts (presentation).
 2. [Using ROS from the command line](https://github.com/francescodelduchetto/RBT1001/wiki/Using-ROS-from-the-command-line)
 3. Write a simple publisher and subscriber node.
 
