@@ -5,6 +5,7 @@
 
 ### Week 1:
 #### Introduction to ROS2 (PC based)
+0. [Setup your workstation](https://github.com/francescodelduchetto/RBT1001/wiki/Setup-your-workstation)
 1. What is ROS and first concepts (presentation).
 2. [Using ROS from the command line](https://github.com/francescodelduchetto/RBT1001/wiki/Using-ROS-from-the-command-line)
 3. [Write a simple publisher and subscriber node](https://github.com/francescodelduchetto/RBT1001/wiki/Write-a-simple-publisher-and-subscriber-node)
