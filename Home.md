@@ -43,5 +43,3 @@
 ### Week 12:
 #### Course review (Paper based) / Modelling and control UAV (PC based)
 
-## Notes
-*1. Parts of material on ROS are extracted from the official ROS humble tutorials, which contains more information than what presented in this module, available at: https://docs.ros.org/en/humble/Tutorials.html* 
