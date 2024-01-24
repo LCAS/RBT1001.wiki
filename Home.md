@@ -15,9 +15,13 @@
 
 ### Week 3:
 #### Direct and inverse kinematics (Paper based)
+1. Guided problems on direct kinematics using geometric approach and DH.
+2. Guided problems on inverse kinematics using analytic approaches. 
 
 ### Week 4:
 #### Programming robots in ROS (PC based)
+1. Implement a ROS node that computes direct kinematics: listen to joint configuration (Q) and returns the EE pose (X). Use geometric approach and/or DH.
+2. Implement a numeric solution (iterative) to the inverse kinematics problem. 
 
 ### Week 5:
 #### Differential kinematics and Planning (Paper based)
