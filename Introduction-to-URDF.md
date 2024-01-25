@@ -1,4 +1,4 @@
-## URDF
+## URDF main components
 The Unified Robotics Description Format (URDF) is an XML specification to model multi-body systems, such as robotic manipulators and mobile robots. URDF is "unified" because allows to specify multiple properties:
 - kinematic chain structure
 - visual appearance (shape and colour)
