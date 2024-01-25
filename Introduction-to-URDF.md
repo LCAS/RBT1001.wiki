@@ -78,8 +78,10 @@ As you can observe, the two robot parts are overlapping and they are both centre
 
 ## Creating a kinematic chain
 
-
 **Refer to the documentation, https://wiki.ros.org/urdf/XML/link and https://wiki.ros.org/urdf/XML/joint, for all the possible link and joint elements and arguments.**
+
+By default, the origin of each link and joint frames are in the fixed frame <0,0,0>. Let's change the 
+
 
 ## Try a complete model
 
