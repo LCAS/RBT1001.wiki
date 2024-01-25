@@ -51,7 +51,7 @@ Each `<link>` represent one part of the robot structure, and defines its charact
 A `<joint>` defines how links are connected to one another they , e.g.:
 ```xml
 <robot name="simple_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
-  <link name="base_link"> <!-- Each link should have a name to distinguish and refer to them -->
+  <link name="base_link"> 
     ...
   </link>
 
@@ -59,8 +59,8 @@ A `<joint>` defines how links are connected to one another they , e.g.:
     ...
   </link>
   <joint name="base_to_link_1" type="fixed">
-    <parent link="base_link"/>
-    <child link="link_1"/>
+    <parent link="base_link"/>  <!-- parent, because in the chain sequence comes before the child -->
+    <child link="link_1"/> <!-- This is the child, connected by the joint to the parent -->
   </joint>
 </robot>
 ``` 
