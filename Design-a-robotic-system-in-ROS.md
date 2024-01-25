@@ -47,3 +47,22 @@ Each `<link>` represent one part of the robot structure, and defines its charact
 </robot>
 
 ``` 
+
+**TODO they have to try and visualize it**
+
+A `<joint>` defines how links are connected to one another they , e.g.:
+```xml
+<robot name="simple_robot">
+  <link name="base_link"> <!-- Each link should have a name to distinguish and refer to them -->
+    ...
+  </link>
+
+  <link name="link_1">
+    ...
+  </link>
+  <joint name="base_to_link_1" type="fixed">
+    <parent link="base_link"/>
+    <child link="link_1"/>
+  </joint>
+</robot>
+``` 
