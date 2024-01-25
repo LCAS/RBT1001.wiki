@@ -47,7 +47,7 @@ Each `<link>` represent one part of the robot structure, and defines its charact
 </robot>
 
 ``` 
-**Refer to the documentation, https://wiki.ros.org/urdf/XML/link, for all the elements and arguments possible.**
+**Refer to the documentation, https://wiki.ros.org/urdf/XML/link, for all the possible link elements and arguments.**
 
 **TODO they have to try and visualize it**
 
