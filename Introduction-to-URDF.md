@@ -47,7 +47,6 @@ Each `<link>` represent one part of the robot structure, and defines its charact
 </robot>
 
 ``` 
-**Refer to the documentation, https://wiki.ros.org/urdf/XML/link, for all the possible link elements and arguments.**
 
 **TODO they have to try and visualize it**
 
@@ -67,3 +66,6 @@ A `<joint>` defines how links are connected to one another they , e.g.:
   </joint>
 </robot>
 ``` 
+
+
+**Refer to the documentation, https://wiki.ros.org/urdf/XML/link and https://wiki.ros.org/urdf/XML/joint, for all the possible elements and arguments.**
