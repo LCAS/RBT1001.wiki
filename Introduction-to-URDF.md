@@ -80,8 +80,43 @@ As you can observe, the two robot parts are overlapping and they are both centre
 
 **Refer to the documentation, https://wiki.ros.org/urdf/XML/link and https://wiki.ros.org/urdf/XML/joint, for all the possible link and joint elements and arguments.**
 
-By default, the origin of each link and joint frames are in the fixed frame <0,0,0>. Let's change the 
+By default, the origin of each link and joint frames are in the fixed frame <0,0,0>. Let's modify the URDF to have the following 1 DOF arm:
 
+**TODO add drawing**
+
+First, we need to "correct" the visual geometry position as, by default most geometries have their origin in the centre of the shape (see the documentation for link above). We can modify the visual origin with:
+```xml
+  <link name="link_1">
+    <visual>
+      <origin xyz="0 0 0.3" rpy="0 0 0"/> <!-- This way we offset the position of the cylinder's centre-->
+      <geometry>
+        <cylinder length="0.6" radius="0.1"/> 
+      </geometry>
+      ...
+    </visual>
+  </link>
+```
+***
+**Try it yourself:**
+1. Modify the URDF accordingly
+2. Compile and visualise as before
+***
+
+Now we need to act on the joint.
+
+```xml
+  <joint name="base_to_link_1" type="continuous">
+    <origin xyz="0 0 0.2" rpy="${pi/2} 0 0"/> <!-- Rotate and offset the link (not its geometry) -->
+    <axis xyz="0 1 0"/> <!-- This is the axis of rotation, by default rotation is on the x axis-->
+    <parent link="base_link"/>
+    <child link="link_1"/>
+  </joint>
+```
+***
+**Try it yourself:**
+1. Modify the URDF accordingly
+2. Compile and visualise as before
+***
 
 ## Try a complete model
 
