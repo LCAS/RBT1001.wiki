@@ -15,7 +15,7 @@
 0. [Setup your workstation](https://github.com/francescodelduchetto/RBT1001/wiki/Setup-your-workstation)
 1. [Introduction to URDF](https://github.com/francescodelduchetto/RBT1001/wiki/Introduction-to-URDF)
 2. Model a 4 DOF robot arm - SCARA robot
-3. Model a 6DOF industrial manipulator - Fanuc cr71a
+3. Model a 6DOF industrial manipulator - FANUC CR-7ia
 
 ### Week 3:
 #### Direct and inverse kinematics (Paper based)
