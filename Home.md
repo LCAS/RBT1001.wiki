@@ -14,7 +14,7 @@
 #### Design a robotic system in ROS (PC based)
 0. [Setup your workstation](https://github.com/francescodelduchetto/RBT1001/wiki/Setup-your-workstation)
 1. [Introduction to URDF](https://github.com/francescodelduchetto/RBT1001/wiki/Introduction-to-URDF)
-2. Model a 3 DOF robot arm
+2. Model a 4 DOF robot arm - SCARA robot
 3. Model an industrial manipulator - Fanuc cr71a
 
 ### Week 3:
