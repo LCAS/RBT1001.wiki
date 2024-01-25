@@ -69,7 +69,7 @@ A `<joint>` defines how links are connected to one another they , e.g.:
 **Try it yourself:**
 1. Create a file named `example1.urdf.xacro` inside `RBT1001/src/week2/description/urdf/`
 2. Add two links and a joint to the urdf (based on the example above)
-3. Run `colcon build` to compile
+3. Run `rebuild`
 4. Visualise the model: `ros2 launch week2 view_robot.launch.py description_file:=example1.urdf.xacro`. Note here we have passed the `description_file` argument with the name of the model you have created.
 5. The Joint State Publisher window, allows you to modify the *q* of each joint in  the model.
 
