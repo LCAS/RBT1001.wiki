@@ -22,13 +22,13 @@ The main elements (or tags) of interest are `<robot>`, `<link>` and `<joint>`, w
 ```
 Each `<link>` represent one part of the robot structure, and defines its characteristics. For example:
 ```xml
-<robot name="simple_robot">
+<robot name="simple_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">  <!-- We need to specify the macro xml language we are using -->
   <link name="base_link"> <!-- Each link should have a name to distinguish and refer to them -->
     <visual>
       <geometry>
         <box size="0.2 0.2 0.2"/> <!-- This specifies the shape of the link -->
       </geometry>
-      <material>
+      <material name="base_material"> <!-- You need to give a name to the material -->
         <color rgba="0.5 0.5 0.5 1"/> <!-- This specifies the color of the link -->
       </material>
     </visual>
@@ -39,7 +39,7 @@ Each `<link>` represent one part of the robot structure, and defines its charact
       <geometry>
         <cylinder length="0.6" radius="0.1"/> 
       </geometry>
-      <material>
+      <material name="link1_material">
         <color rgba="0 1 0 1"/>
       </material>
     </visual>
@@ -50,7 +50,7 @@ Each `<link>` represent one part of the robot structure, and defines its charact
 
 A `<joint>` defines how links are connected to one another they , e.g.:
 ```xml
-<robot name="simple_robot">
+<robot name="simple_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
   <link name="base_link"> <!-- Each link should have a name to distinguish and refer to them -->
     ...
   </link>
@@ -75,4 +75,11 @@ A `<joint>` defines how links are connected to one another they , e.g.:
 As you can observe, the two robot parts are overlapping and they are both centred in the world origin <0,0,0>. That is because we have not specified their frames.
 ***
 
+## Creating a kinematic chain
+
+
 **Refer to the documentation, https://wiki.ros.org/urdf/XML/link and https://wiki.ros.org/urdf/XML/joint, for all the possible link and joint elements and arguments.**
+
+## Try a complete model
+
+
