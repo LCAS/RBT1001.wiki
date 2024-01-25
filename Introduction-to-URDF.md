@@ -58,7 +58,7 @@ A `<joint>` defines how links are connected to one another they , e.g.:
   <link name="link_1">
     ...
   </link>
-  <joint name="base_to_link_1" type="fixed">
+  <joint name="base_to_link_1" type="continuous">
     <parent link="base_link"/>  <!-- parent, because in the chain sequence comes before the child -->
     <child link="link_1"/> <!-- This is the child, connected by the joint to the parent -->
   </joint>
