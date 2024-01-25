@@ -68,4 +68,4 @@ A `<joint>` defines how links are connected to one another they , e.g.:
 ``` 
 
 
-**Refer to the documentation, https://wiki.ros.org/urdf/XML/link and https://wiki.ros.org/urdf/XML/joint, for all the possible elements and arguments.**
+**Refer to the documentation, https://wiki.ros.org/urdf/XML/link and https://wiki.ros.org/urdf/XML/joint, for all the possible link and joint elements and arguments.**
