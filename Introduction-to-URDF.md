@@ -48,8 +48,6 @@ Each `<link>` represent one part of the robot structure, and defines its charact
 
 ``` 
 
-**TODO they have to try and visualize it**
-
 A `<joint>` defines how links are connected to one another they , e.g.:
 ```xml
 <robot name="simple_robot">
@@ -67,5 +65,11 @@ A `<joint>` defines how links are connected to one another they , e.g.:
 </robot>
 ``` 
 
+***
+**Try it yourself:**
+1. Create a file named `example1.urdf.xacro` inside `RBT1001/src/week2/description/urdf/`
+2. Add two links and a joint to the urdf (based on the example above)
+3. 
+***
 
 **Refer to the documentation, https://wiki.ros.org/urdf/XML/link and https://wiki.ros.org/urdf/XML/joint, for all the possible link and joint elements and arguments.**
