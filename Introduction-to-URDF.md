@@ -102,7 +102,7 @@ First, we need to "correct" the visual geometry position as, by default most geo
 2. Compile and visualise as before
 ***
 
-Now we need to act on the joint.
+Now we need to act on the joint. This allows to specify the pose of the frame q1 and the axis of rotation for revolute joints (or translation for prismatic joints).
 
 ```xml
   <joint name="base_to_link_1" type="continuous">
