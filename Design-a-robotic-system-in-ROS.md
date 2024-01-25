@@ -1,0 +1,49 @@
+## URDF
+The Unified Robotics Description Format (URDF) is an XML specification to model multi-body systems, such as robotic manipulators and mobile robots. URDF is "unified" because allows to specify multiple properties:
+- kinematic chain structure
+- visual appearance (shape and colour)
+- collision zones
+- physical properties (dynamics, inertia, contact coefficients, etc)
+- other elements, such as controllers and plug-ins
+
+The main elements (or tags) of interest are `<robot>`, `<link>` and `<joint>`, which are nested in a hierarchical structure. `<link>` and `<joint>` are *children* of the `<robot>` element, conversely `<robot>` is a *parent* of the other two elements.
+```xml
+<robot>
+	<link>
+		...
+	</link>
+	<link>
+		...
+	</link>
+	<joint>
+		...
+	</joint>
+</robot>
+```
+Each `<link>` represent one part of the robot structure, and defines its characteristics. For example:
+```xml
+<robot name="simple_robot">
+  <link name="base_link"> <!-- Each link should have a name to distinguish and refer to them -->
+    <visual>
+      <geometry>
+        <box size="0.2 0.2 0.2"/> <!-- This specifies the shape of the link -->
+      </geometry>
+      <material>
+        <color rgba="0.5 0.5 0.5 1"/> <!-- This specifies the color of the link -->
+      </material>
+    </visual>
+  </link>
+
+  <link name="link_1">
+    <visual>
+      <geometry>
+        <cylinder length="0.6" radius="0.1"/> 
+      </geometry>
+      <material>
+        <color rgba="0 1 0 1"/>
+      </material>
+    </visual>
+  </link>
+</robot>
+
+``` 
