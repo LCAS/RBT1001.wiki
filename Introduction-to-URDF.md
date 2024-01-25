@@ -120,4 +120,8 @@ Now we need to act on the joint. This allows to specify the pose of the frame q1
 
 ## Try a complete model
 
+1. On a terminal, run: `ros2 launch week2 view_robot.launch.py`. This will open the configuration of a 2 DOF arm with two revolute joints.
+2. On the VSCode editor, open the file `RBT1001/src/robots_description/rrbot/urdf/rrbot_descriprion.urdf.xacro` to visualise the robot description.
+3. See how in URDF you can specify macro arguments to avoid inserting "magic numbers" (bad practice!); e.g., `<xacro:property name="height1" value="2" />`
+4. See how URDF allows to specify collision areas and inertia parameters for the links; joint limits and dynamic parameters for the joints. 
 
