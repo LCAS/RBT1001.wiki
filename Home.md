@@ -58,6 +58,9 @@
 ### Week 8:
 #### Robot simulation and programming (PC based - INB1101)
 
+1. ROS2 + Gazebo
+
+
 ### Week 9:
 #### Robot dynamics (Tutorial - INB1101)
 *NOTE: Bring pen and paper!*
