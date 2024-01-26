@@ -20,6 +20,7 @@
 ### Week 3:
 #### Direct and inverse kinematics (Tutorial - INB1101)
 *NOTE: Bring pen and paper!*
+
 1. Solve Euler angles for direct and inverse problems
 2. Forward and inverse kinematic for 2 and 3 DOF arms
 3. Derive forward and inverse kinematics for the 6 DOF FANUC CR-7iA  
@@ -33,6 +34,7 @@
 ### Week 5:
 #### Differential kinematics and Planning (Tutorial - INB1101)
 *NOTE: Bring pen and paper!*
+
 1. Derive Jacobian matrices for 2, 3 and 6 DOF arms.
 2. Trajectory planning with 2 and 6 DOF arms.
 3. Implementation of trajectory planning for a 6 DOF robot. 
@@ -40,18 +42,25 @@
 ### Week 6:
 #### Programming and control of robotic manipulator: Programming industrial robot (Lab based  - INB0104)
 *NOTE: Bring your own laptop!*
+
 0. Health and Safety Induction
-1. Interfacing with a real robot
-2. ...
+1. Interfacing with a real robot - FANUC CR-7iA
+2. Trajectory planning
+3. Using the gripper
 
 ### Week 7:
 #### Design a control program for a robotic manipulator in different coordinate frames (Lab based  - INB0104)
+*NOTE: Bring your own laptop!*
+ 
+1. Implement a control algorithm for the FANUC CR-7iA
+2. Using external sensors.  
 
 ### Week 8:
 #### Robot simulation and programming (PC based - INB1101)
 
 ### Week 9:
-#### Robot dynamics (Paper based - INB1101)
+#### Robot dynamics (Tutorial - INB1101)
+*NOTE: Bring pen and paper!*
 
 ### Week 10:
 #### Modelling dynamics of robotic manipulator (PC based - INB1101)
@@ -60,5 +69,5 @@
 #### Workshop 11: Modelling and control mobile robot (PC based - INB1101)
 
 ### Week 12:
-#### Course review (Paper based - INB1101) / Modelling and control UAV (PC based - INB1101)
+#### Course review (Tutorial - INB1101) / Modelling and control UAV (PC based - INB1101)
 
