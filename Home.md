@@ -15,12 +15,15 @@
 0. [Setup your workstation](https://github.com/francescodelduchetto/RBT1001/wiki/Setup-your-workstation)
 1. [Introduction to URDF](https://github.com/francescodelduchetto/RBT1001/wiki/Introduction-to-URDF)
 2. Model a 4 DOF robot arm - SCARA robot
-3. Model a 6DOF industrial manipulator - FANUC CR-7ia
+3. Model a 6DOF industrial manipulator - FANUC CR-7iA
 
 ### Week 3:
-#### Direct and inverse kinematics (Paper based)
-1. Guided problems on direct kinematics using geometric approach and DH.
-2. Guided problems on inverse kinematics using analytic approaches. 
+#### Direct and inverse kinematics (Tutorial)
+*NOTE: Bring pen and paper!*
+1. Solve Euler angles for direct and inverse problems
+2. Forward and inverse kinematic for 2 and 3 DOF arms
+3. Derive forward and inverse kinematics for the 6 DOF FANUC CR-7iA  
+4. Implement the 6 DOF solution with Python/ROS
 
 ### Week 4:
 #### Programming robots in ROS (PC based)
