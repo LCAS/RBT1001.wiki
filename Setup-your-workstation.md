@@ -5,7 +5,7 @@ The following are the instructions to setup your PC so that you are ready to do 
 ## 1. Clone the repository
 
 1. Open a terminal (e.g., Alt+F2, type `gnome-terminal`, press Enter)
-2. Execute the following command: `git clone https://github.com/francescodelduchetto/RBT1001.git`
+2. Execute the following command: `git clone https://github.com/LCAS/RBT1001.git`
 3. Execute: `cd RBT1001`
 
 ## 2. Open the ROS2 container
