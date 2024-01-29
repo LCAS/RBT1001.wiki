@@ -15,7 +15,7 @@ In this last part of the workshop, you will have to implement the code to contro
   
 - If any turtle collides with another turtle in their back with their head, the hit turtle will be killed and re-spawned in a random location. 
 
-- Advertise a `/reset_controller` service that restarts the simulation, i.e., clear everything and re-spawn 3 turtles at random locations. 
+- Advertise a `/reset_controller` service that restarts the simulation and controller, i.e., clear everything and re-spawn 3 turtles at random locations. 
 
 ## FAQ
 - *How do I teleport/kill/spawn a turtle?: inspect the `turtlesim` node from a terminal...*
