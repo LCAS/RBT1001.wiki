@@ -84,5 +84,3 @@ To learn the details of a msg or srv type, you can launch:
 ```bash
 ros2 interface show geometry_msgs/msg/Twist
 ```
-
-## TF
