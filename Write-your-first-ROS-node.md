@@ -17,6 +17,6 @@ In this last part of the workshop, you will have to implement the code to contro
   
 
 ## FAQ
-- *How do I teleport a turtle?: inspect the `turtlesim` node from a terminal...*
+- *How do I teleport/kill/spawn a turtle?: inspect the `turtlesim` node from a terminal...*
 - *How do I get the position of turtle1?: create a new subscriber to listen to its pose.*
 - *How do I check the position of collisions (head or back)?: use the orientation of the turtles.*
