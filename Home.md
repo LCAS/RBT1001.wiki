@@ -5,11 +5,14 @@
 
 ### Week 1:
 #### Introduction to ROS2 (PC based - INB1101)
+**[Preparation Materials](https://github.com/LCAS/RBT1001/wiki/Preparation-Materials-%E2%80%90-week-1)*
+
 0. [Setup your workstation](https://github.com/francescodelduchetto/RBT1001/wiki/Setup-your-workstation)
 1. What is ROS and first concepts (presentation).
 2. [Using ROS from the command line](https://github.com/francescodelduchetto/RBT1001/wiki/Using-ROS-from-the-command-line)
 3. [Write your first ROS node](https://github.com/francescodelduchetto/RBT1001/wiki/Write-your-first-ROS-node)
 
+---
 ### Week 2:
 #### Design a robotic system in ROS (PC based - INB1101)
 0. [Setup your workstation](https://github.com/francescodelduchetto/RBT1001/wiki/Setup-your-workstation)
@@ -17,6 +20,7 @@
 2. Model a 4 DOF robot arm - SCARA robot
 3. Model a 6DOF industrial manipulator - FANUC CR-7iA
 
+---
 ### Week 3:
 #### Direct and inverse kinematics (Tutorial - INB1101)
 *NOTE: Bring pen and paper!*
@@ -25,12 +29,14 @@
 2. Forward and inverse kinematic for 2 and 3 DOF arms
 3. Derive forward and inverse kinematics for the 6 DOF FANUC CR-7iA  
 
+---
 ### Week 4:
 #### Programming robots in ROS (PC based - INB1101)
 
 1. Implement the kinematic 6 DOF solutions from previous week with Python/ROS, using geometric approach and DH.
 2. Implement a numeric solution (iterative) to the inverse kinematics problem. 
 
+---
 ### Week 5:
 #### Differential kinematics and Planning (Tutorial - INB1101)
 *NOTE: Bring pen and paper!*
@@ -39,6 +45,7 @@
 2. Trajectory planning with 2 and 6 DOF arms.
 3. Implementation of trajectory planning for a 6 DOF robot. 
 
+---
 ### Week 6:
 #### Programming and control of robotic manipulator: Programming industrial robot (Lab based  - INB0104)
 *NOTE: Bring your own laptop!*
@@ -48,6 +55,7 @@
 2. Trajectory planning
 3. Using the gripper
 
+---
 ### Week 7:
 #### Design a control program for a robotic manipulator in different coordinate frames (Lab based  - INB0104)
 *NOTE: Bring your own laptop!*
@@ -55,22 +63,26 @@
 1. Implement a control algorithm for the FANUC CR-7iA
 2. Using external sensors.  
 
+---
 ### Week 8:
 #### Robot simulation and programming (PC based - INB1101)
 
 1. ROS2 + Gazebo
 
-
+---
 ### Week 9:
 #### Robot dynamics (Tutorial - INB1101)
 *NOTE: Bring pen and paper!*
 
+---
 ### Week 10:
 #### Modelling dynamics of robotic manipulator (PC based - INB1101)
 
+---
 ### Week 11:
 #### Workshop 11: Modelling and control mobile robot (PC based - INB1101)
 
+---
 ### Week 12:
 #### Course review (Tutorial - INB1101) / Modelling and control UAV (PC based - INB1101)
 
