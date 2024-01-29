@@ -70,6 +70,28 @@ class TurtlesController(Node):
 ```
 
 ## Using services 
+The following code creates a service called `reset_controller`, defines its type (`Empty`) and the callback function that will be called upon receiving a service request. The callback receives the `request` and will return a `response` message. In this case, both are empty messages.
+```python
+      ...
+      self.reset_srv = self.create_service(Empty, 'reset_controller', self.reset_cb)
+      ...
+      def reset_cb(self, request, response):
+         ...
+         return response
+```
+
+```python
+        ...
+        self.t1_pen_cli = self.create_client(SetPen, '/turtle1/set_pen')
+        while not self.t1_pen_cli.wait_for_service(timeout_sec=1.0):
+            self.get_logger().info('service not available, waiting again...')
+
+        t1_pen_req = SetPen.Request()
+
+        self.future = self.t1_pen_cli.call_async(t1_pen_req)
+        ...
+```
+
 
 ## Your Task
 In this last part of the workshop, you will have to implement the code to control multiple turtles in the turtlesim. The code must:
