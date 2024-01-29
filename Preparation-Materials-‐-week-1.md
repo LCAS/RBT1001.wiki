@@ -1,6 +1,6 @@
 # Index:
-1. [Bash Commands Refresher]()
-2. [Python Programming Refresher]()
+1. [Bash Commands Refresher](https://github.com/LCAS/RBT1001/wiki/Preparation-Materials-%E2%80%90-week-1#bash-commands-refresher)
+2. [Python Programming Refresher](https://github.com/LCAS/RBT1001/wiki/Preparation-Materials-%E2%80%90-week-1#python-programming-refresher)
 ----
 
 # Bash Commands Refresher
