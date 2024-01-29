@@ -83,6 +83,7 @@ In this last part of the workshop, you will have to implement the code to contro
 - Advertise a `/reset_controller` service that restarts the simulation and controller, i.e., clear everything and re-spawn 3 turtles at random locations. 
 
 ## FAQ
-- *How do I teleport/kill/spawn a turtle?: inspect the `turtlesim` node from a terminal...*
-- *How do I get the position of turtle1?: create a new subscriber to listen to its pose.*
-- *How do I check the position of collisions (head or back)?: use the orientation of the turtles.*
+- **Q**:*How do I teleport/kill/spawn a turtle?* **R**: inspect the `turtlesim` node from a terminal...
+- **Q**:*How do I get the position of turtle1?*  **R**: create a new subscriber to listen to its pose.
+- **Q**:*How do I check the position of collisions (head or back)?* **R**: use the orientation of the turtles.
+- **Q**:*I have modified my code and saved the file, but the execution remained unchanged?* **R:** you need to run `rebuild` everytime you make a modification to a ROS file.
