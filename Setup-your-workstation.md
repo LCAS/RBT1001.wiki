@@ -21,6 +21,22 @@ The system configuration for writing and executing ROS code is already setup for
 The first time you perform this, it will download and compile the ROS system and all the dependencies; therefore, it will take quite some time. 
 
 ## 3. Connect to VNC (Graphical Interface)
+### Option 1
+
+1. Click on the "Port" in VSCode, find the "novnc" port, right click on it to open the menu, and then choose either "Open in Browser" to open it outside of VSCode or "Preview in Editor" to have it open within VSCode:
+
+   <img width="735" alt="image" src="https://github.com/LCAS/ros2-teaching-ws/assets/1153084/2b0bdfa9-07ea-4238-a0b9-dd2dc8f4c111">
+
+2. (recommended) Set the dekstop scaling by clicking on the settings cog and choose scaling mode "Remote Resizing" if it's not set
+
+   <img width="292" alt="image" src="https://github.com/LCAS/ros2-teaching-ws/assets/1153084/2d9bc88e-7319-4723-968a-0aa08db026ef">
+
+3. click on "Connect" and enter the password `vscode` when prompted:
+
+   <img width="455" alt="image" src="https://github.com/LCAS/ros2-teaching-ws/assets/1153084/ddc224eb-5980-4d9a-994e-b05aa1e9fc1d">
+
+
+### Option 2
 
 1. Click on the VNC extension in VSCode:
  
