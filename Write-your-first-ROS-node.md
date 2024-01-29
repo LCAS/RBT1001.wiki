@@ -80,6 +80,8 @@ The following code creates a service called `reset_controller`, defines its type
          return response
 ```
 
+To call services advertised by other nodes, we need to create a service client that connects to the corresponding server. In the example below, we create a client to the `/turtle1/set_pen` service. Note that it is possible that the service is not reachable (for example, because it's ROS node has not been launched or because there's a connection issue), therefore, we need to make sure that it is reachable before sending a service request.  
+
 ```python
         ...
         self.t1_pen_cli = self.create_client(SetPen, '/turtle1/set_pen')
@@ -89,9 +91,10 @@ The following code creates a service called `reset_controller`, defines its type
         t1_pen_req = SetPen.Request()
 
         self.future = self.t1_pen_cli.call_async(t1_pen_req)
+        rclpy.spin_until_future_complete(self, self.future)
         ...
 ```
-
+The client `call_async` method is non-blocking - it calls the service and returns the response once finished. `rclpy.spin_until_future_complete` is needed to block execution until the service call has been fulfilled. 
 
 ## Your Task
 In this last part of the workshop, you will have to implement the code to control multiple turtles in the turtlesim. The code must:
