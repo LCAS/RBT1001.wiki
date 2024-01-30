@@ -81,6 +81,7 @@ As you can observe, the two robot parts are overlapping and they are both centre
 **Refer to the documentation, https://wiki.ros.org/urdf/XML/link and https://wiki.ros.org/urdf/XML/joint, for all the possible link and joint elements and arguments.**
 
 By default, the origin of each link and joint frames are in the fixed frame <0,0,0>. Let's modify the URDF to have the following 1 DOF arm:
+
 ![robot1 drawio](https://github.com/francescodelduchetto/RBT1001/assets/7307164/a845de06-151b-482a-bf0e-41c247742008)
 
 
