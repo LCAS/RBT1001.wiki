@@ -1,4 +1,4 @@
-On VSCode, open the file `turtles_controller.py`. This is a template that is already pre-filled with some definitions and statements to make it easier to write your first ROS node.
+On VSCode, open the file `RBT1001/src/week1/week1/turtles_controller.py`. This is a template that is already pre-filled with some definitions and statements to make it easier to write your first ROS node.
 
 ## Define your node
 A python ROS should start with a main function, such as:
