@@ -8,7 +8,7 @@
 **[Preparation Materials](https://github.com/LCAS/RBT1001/wiki/Preparation-Materials-%E2%80%90-week-1)*
 
 0. [Setup your workstation](https://github.com/francescodelduchetto/RBT1001/wiki/Setup-your-workstation)
-1. What is ROS and first concepts (presentation).
+1. [What is ROS and first concepts (presentation)](https://blackboard.lincoln.ac.uk/bbcswebdav/xid-20609705_2)
 2. [Using ROS from the command line](https://github.com/francescodelduchetto/RBT1001/wiki/Using-ROS-from-the-command-line)
 3. [Write your first ROS node](https://github.com/francescodelduchetto/RBT1001/wiki/Write-your-first-ROS-node)
 
