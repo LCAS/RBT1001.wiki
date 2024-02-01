@@ -3,10 +3,14 @@ The following are the instructions to setup your PC so that you are ready to do 
 - we update the code in this repository weekly, hence to be sure you are always working with the most up-to-date code.
 
 ## 1. Clone the repository
+**If you are on a Windows PC you need to do two additional steps before going forwards:**
 
+   - Open a terminal, type `git config --global core.autocrlf false` and press Enter
+   - Make sure docker is running by launching the docker desktop application
+
+Then:
 1. Open a terminal (e.g., Alt+F2, type `gnome-terminal`, press Enter)
 2. Execute the following command: `git clone https://github.com/LCAS/RBT1001.git`
-3. Execute: `cd RBT1001`
 
 ## 2. Open the ROS2 container
 The system configuration for writing and executing ROS code is already setup for you in a Docker container which is directly importable into your VS Code workspace. This will avoid you executing many additional steps the you will need instead to perform if you want to run it on your PC.
