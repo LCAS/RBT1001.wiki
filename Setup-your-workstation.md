@@ -5,7 +5,7 @@ The following are the instructions to setup your PC so that you are ready to do 
 ## 1. Clone the repository
 **If you are on a Windows PC you need to do two additional steps before going forwards:**
 
-   - Open a terminal, type `git config --global core.autocrlf false` and press Enter
+   - Open a terminal(e.g., Alt+F2, type `gnome-terminal`, press Enter), type `git config --global core.autocrlf false` and press Enter
    - Make sure docker is running by launching the docker desktop application
 
 Then:
