@@ -23,6 +23,8 @@ The main elements (or tags) of interest are `<robot>`, `<link>` and `<joint>`, w
 Each `<link>` represent one part of the robot structure, and defines its characteristics. For example:
 ```xml
 <robot name="simple_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">  <!-- We need to specify the macro xml language we are using -->
+  <link name="world"/>
+  
   <link name="base_link"> <!-- Each link should have a name to distinguish and refer to them -->
     <visual>
       <geometry>
@@ -51,16 +53,22 @@ Each `<link>` represent one part of the robot structure, and defines its charact
 A `<joint>` defines how links are connected to one another they , e.g.:
 ```xml
 <robot name="simple_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <link name="world"/>
   <link name="base_link"> 
     ...
   </link>
-
   <link name="link_1">
     ...
   </link>
+
+  <joint name="fixed" type="fixed">
+    <parent link="world"/>    <!-- parent, because in the chain sequence comes before the child -->
+    <child link="base_link"/> <!-- This is the child, connected by the joint to the parent -->
+  </joint>
+
   <joint name="base_to_link_1" type="continuous">
-    <parent link="base_link"/>  <!-- parent, because in the chain sequence comes before the child -->
-    <child link="link_1"/> <!-- This is the child, connected by the joint to the parent -->
+    <parent link="base_link"/>
+    <child link="link_1"/>
   </joint>
 </robot>
 ``` 
