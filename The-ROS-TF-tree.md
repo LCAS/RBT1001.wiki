@@ -38,3 +38,7 @@ At time 1707135675.157117663
   0.000  0.000  0.000  1.000
 ```
 
+***
+**Try it yourself:**
+Check how translation and orientation changes when you move the robot's joints.
+***
