@@ -61,12 +61,12 @@ A `<joint>` defines how links are connected to one another they , e.g.:
     ...
   </link>
 
-  <joint name="fixed" type="fixed">
+  <joint name="fixed" type="fixed"> <!-- it's a fixed frame because we do not want the base to move -->
     <parent link="world"/>    <!-- parent, because in the chain sequence comes before the child -->
     <child link="base_link"/> <!-- This is the child, connected by the joint to the parent -->
   </joint>
 
-  <joint name="base_to_link_1" type="continuous">
+  <joint name="base_to_link_1" type="continuous"> <!-- Continuous, meaning it can rotate without upper/lower limits -->
     <parent link="base_link"/>
     <child link="link_1"/>
   </joint>
@@ -95,6 +95,14 @@ By default, the origin of each link and joint frames are in the fixed frame <0,0
 
 First, we need to "correct" the visual geometry position as, by default most geometries have their origin in the centre of the shape (see the documentation for link above). We can modify the visual origin with:
 ```xml
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0.1" rpy="0 0 0"/><!-- This way we offset the position of the box's centre-->
+      <geometry>
+        <box size="0.2 0.2 0.2"/> 
+      </geometry>
+     ...
+  </link>
   <link name="link_1">
     <visual>
       <origin xyz="0 0 0.3" rpy="0 0 0"/> <!-- This way we offset the position of the cylinder's centre-->
@@ -102,12 +110,11 @@ First, we need to "correct" the visual geometry position as, by default most geo
         <cylinder length="0.6" radius="0.1"/> 
       </geometry>
       ...
-    </visual>
   </link>
 ```
 ***
 **Try it yourself:**
-1. Modify the URDF accordingly
+1. Modify the URDF as above
 2. Compile and visualise as before
 ***
 
@@ -123,7 +130,7 @@ Now we need to act on the joint. This allows to specify the pose of the frame q1
 ```
 ***
 **Try it yourself:**
-1. Modify the URDF accordingly
+1. Modify the URDF as above
 2. Compile and visualise as before
 ***
 
