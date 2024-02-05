@@ -88,7 +88,10 @@ As you can observe, the two robot parts are overlapping and they are both centre
 
 **Refer to the documentation, https://wiki.ros.org/urdf/XML/link and https://wiki.ros.org/urdf/XML/joint, for all the possible link and joint elements and arguments.**
 
-By default, the origin of each link and joint frames are in the fixed frame <0,0,0>. Let's modify the URDF to have the following 1 DOF arm:
+By default, the origin of each link and joint frames are in the fixed frame <0,0,0>. 
+
+### Task 1: Create a 1 DOF kinematic structure
+Let's modify the URDF to have the following 1 DOF arm:
 
 ![robot1 drawio](https://github.com/francescodelduchetto/RBT1001/assets/7307164/a845de06-151b-482a-bf0e-41c247742008)
 
@@ -132,9 +135,34 @@ Now we need to act on the joint. This allows to specify the pose of the frame q1
 **Try it yourself:**
 1. Modify the URDF as above
 2. Compile and visualise as before
+3. On RVIZ, click "Add" (on the bottom left):
+ 
+   ![Screenshot from 2024-02-05 11-25-32](https://github.com/LCAS/RBT1001/assets/7307164/d1cce2c5-856c-4307-9f9a-db2ccc64f2a1)
+4. Add an "Axes" object:
+
+   ![Screenshot from 2024-02-05 11-26-50](https://github.com/LCAS/RBT1001/assets/7307164/443ef3e2-1f16-4cda-a0d9-3d8193cf3ef2)
+5. You can now change the link frame shown by selecting a different "Reference Frame" (from the left bar):
+  
+   ![Screenshot from 2024-02-05 11-29-21](https://github.com/LCAS/RBT1001/assets/7307164/77beed71-d1a2-4a58-9e14-405f3eee6fc5)
+
 ***
 
-## Try a complete model
+Finally, we now need to define the origin position of the base link of our robot with respect to the world frame base on the requirements of the problem.
+
+```xml
+  <joint name="fixed" type="fixed">
+    <origin xyz="2.5 -1 0" rpy="0 0 0"/>
+    <parent link="world"/>
+    <child link="base_link"/>
+  </joint>
+```
+***
+**Try it yourself:**
+1. Modify the URDF as above
+2. Compile and visualise as before
+***
+
+### Task 2: explore a complete model
 
 1. On a terminal, run: `ros2 launch week2 view_robot.launch.py`. This will open the configuration of a 2 DOF arm with two revolute joints.
 2. On the VSCode editor, open the file `RBT1001/src/robots_description/rrbot/urdf/rrbot_descriprion.urdf.xacro` to visualise the robot description.
