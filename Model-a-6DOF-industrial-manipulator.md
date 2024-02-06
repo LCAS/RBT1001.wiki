@@ -15,4 +15,4 @@ To help with the directions of rotation, use the Roll-Pitch-Yaw angles as refere
 
 - **Note:** Each joint is *revolute* and for each we need to specify the joint limits and velocity. Values are already provided in the file based on the manufacturer specifications: 
 
-![Screenshot from 2024-02-06 10-46-50](https://github.com/LCAS/RBT1001/assets/7307164/4ffb61e3-6bc2-438e-a756-955227824477)
+  ![Screenshot from 2024-02-06 10-46-50](https://github.com/LCAS/RBT1001/assets/7307164/4ffb61e3-6bc2-438e-a756-955227824477)
