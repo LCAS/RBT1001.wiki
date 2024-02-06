@@ -75,7 +75,7 @@ A `<joint>` defines how links are connected to one another they , e.g.:
 
 ***
 **Try it yourself:**
-1. Create a file named `simple_robot.urdf.xacro` inside `RBT1001/src/week2/description/urdf/`
+1. Open a file named `simple_robot.urdf.xacro` inside `RBT1001/src/week2/description/urdf/`
 2. Add two links and a joint to the urdf (based on the example above)
 3. Run `rebuild`
 4. Visualise the model: `ros2 launch week2 view_robot.launch.py description_file:=simple_robot.urdf.xacro`. Note here we have passed the `description_file` argument with the name of the model you have created.
