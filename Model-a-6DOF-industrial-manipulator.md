@@ -9,6 +9,8 @@ To help with the directions of rotation, use the Roll-Pitch-Yaw angles as refere
 
 - If you open the file `src/week2/description/urdf/6dof.urdf.xacro` you will have a skeleton urdf for this robot that needs to be completed by inputting the correct joints as above. You can assume that the `base_link` frame is on the `world` frame.
 
+- **Note:** you can launch the visualisation node via: `ros2 launch week2 view_robot.launch.py description_file:=6dof.urdf.xacro`
+
 - **Note:** Each Link has a 3D mesh object specifying its geometry. In this case, we are lucky because this is provided by the manufacturer and we can render a realistic robot.
 
 - **Note:** Each joint is *revolute* and for each we need to specify the joint limits and velocity. Values are already provided in the file based on the manufacturer specifications: 
