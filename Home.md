@@ -15,6 +15,8 @@
 ---
 ### Week 2:
 #### Design a robotic system in ROS (PC based - INB1101)
+**[Preparation Materials](https://github.com/LCAS/RBT1001/wiki/Preparation-Materials-%E2%80%90-week-2)*
+
 0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation)
 1. [Introduction to URDF](https://github.com/LCAS/RBT1001/wiki/Introduction-to-URDF)
 2. [Model a 6DOF industrial manipulator](https://github.com/LCAS/RBT1001/wiki/Model-a-6DOF-industrial-manipulator)
