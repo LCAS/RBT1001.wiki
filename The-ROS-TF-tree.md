@@ -24,7 +24,7 @@ For example, let's visualise the transformation between the base of the robot an
 ```bash
 ros2 run tf2_ros tf2_echo base_link tool_link
 ```
-and you'll see something translation and rotation parameters, also represented as a transformation matrix:
+and you'll see something translation and rotation parameters, also represented as an homogeneous transformation matrix:
 ```
 At time 1707135675.157117663
 - Translation: [1.332, 0.200, 1.811]
@@ -40,5 +40,7 @@ At time 1707135675.157117663
 
 ***
 **Try it yourself:**
-Check how translation and orientation changes when you move the robot's joints.
+Check how translation and orientation changes when you move the robot's joints. Can you identify the elementary transformations you have seen in class?
+<img width="1000" alt="image" src=https://github.com/LCAS/RBT1001/assets/7307164/c68f8860-e680-4b4d-a885-9a6e7330cb45>
+
 ***
