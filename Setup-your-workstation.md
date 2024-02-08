@@ -6,15 +6,15 @@ The following are the instructions to setup your PC so that you are ready to do 
 ### If you are cloning for the first time:
 **If you are on a Windows PC the following two additional steps are required:**
 
-   - Open a terminal(e.g., Alt+F2, type `gnome-terminal`, press Enter), type `git config --global core.autocrlf false` and press Enter
+   - Open a terminal(e.g., window's powershell), type `git config --global core.autocrlf false` and press Enter
    - Make sure docker is running by launching the docker desktop application
 
 Then:
-1. Open a terminal (e.g., Alt+F2, type `gnome-terminal`, press Enter)
+1. Open a terminal (e.g., window's powershell)
 2. Execute the following command: `git clone https://github.com/LCAS/RBT1001.git`
 
 ### If you already have a local copy:
-1. Open a terminal (e.g., Alt+F2, type `gnome-terminal`, press Enter)
+1. Open a terminal (e.g., window's powershell)
 2. Locate and move to the RBT1001 folder on your system; e.g. `cd /home/computing/RBT1001`
 3. Pull the latest changes: `git pull`
 
