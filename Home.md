@@ -28,6 +28,8 @@
 #### Direct and inverse kinematics (Tutorial - INB1101)
 *NOTE: Bring pen and paper!*
 
+**[trigonometric Identities Cheatsheet](https://github.com/LCAS/RBT1001/wiki/Trigonometric-Identities-Cheatsheet)*
+
 1. [Solve Euler angles for direct and inverse problems](https://github.com/LCAS/RBT1001/wiki/Euler-Angles-%E2%80%90-Direct-and-Inverse-Problems)
 2. [Solve Direct and Inverse Kinematics problems](https://github.com/LCAS/RBT1001/wiki/Solve-Inverse-and-Direct-Kinematics-Problems)
 
