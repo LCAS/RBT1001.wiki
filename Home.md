@@ -29,8 +29,7 @@
 *NOTE: Bring pen and paper!*
 
 1. [Solve Euler angles for direct and inverse problems](https://github.com/LCAS/RBT1001/wiki/Euler-Angles-%E2%80%90-Direct-and-Inverse-Problems)
-2. Forward and inverse kinematic for a 2 DOF and a Scara robot
-3. Derive forward and inverse kinematics for the 6 DOF FANUC CR-7iA  
+2. [Solve Direct and Inverse Kinematics problems](https://github.com/LCAS/RBT1001/wiki/Solve-Inverse-and-Direct-Kinematics-Problems)
 
 ---
 ### Week 4:
