@@ -13,6 +13,8 @@ Check that all the computed vectors match with the expected values and, if not, 
 
 Open the file `week4/scripts/forward_kinematics.py` and implement the function `symbolic_FK()` which combines the elementary operations defined in step 1 to model the forward kinematics of the CR7iA 6DOF robot. The transformation should represent the homogeneuos transformation from the `base_link` to the `tool_link`: ${}^{base}T_{tool}$. The definition of links and joints can be derived from the URDF created in week2: `src/week2/description/urdf/6dof.urdf.xacro`.
 
-...
+Note that the `forward_kinematics.py` script also contains another function that converts a symbolic matrix into a numeric one by substituting all the joint angle values and axes translations.
+
+Once you have finished implementing the symbolic transformation, execute the script and look at the output printed. Does it give the expected values? Try changing the values for the q angles, does the `tool_link` translation w.r.t the `base_link` correspond to your expectation?
 
 ## 3. Compare your transformations with the ones from `tf2` 
