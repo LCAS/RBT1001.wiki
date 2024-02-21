@@ -18,3 +18,6 @@ Note that the `forward_kinematics.py` script also contains another function that
 Once you have finished implementing the symbolic transformation, execute the script and look at the output printed. Does it give the expected values? Try changing the values for the q angles, does the `tool_link` translation w.r.t the `base_link` correspond to your expectation?
 
 ## 3. Compare your transformations with the ones from `tf2` 
+
+
+Click the "Randomize" button in the Joint State Publisher window and compare the results from your code to the one computed by tf2.
