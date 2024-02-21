@@ -20,4 +20,4 @@ Once you have finished implementing the symbolic transformation, execute the scr
 ## 3. Compare your transformations with the ones from `tf2` 
 
 
-Click the "Randomize" button in the Joint State Publisher window and compare the results from your code to the one computed by tf2.
+Click the "Randomize" button in the Joint State Publisher window and compare the results from your code to the one computed by `tf2`.
