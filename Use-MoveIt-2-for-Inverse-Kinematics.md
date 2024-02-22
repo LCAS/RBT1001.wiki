@@ -59,3 +59,12 @@ Once a configuration for the robot end effect is provided, it can search for an 
 Note that the solution cannot always be found, because it uses a numerical method based on Newton's Method.
 
 You can run this code by launching: `ros2  launch moveit2_tutorials robot_model_and_robot_state_tutorial.launch.py`
+
+If you open the file `/home/lcas/ws/src/moveit_resources/panda_moveit_config/config/kinematics.yaml` you can see that one can specify the Inverse Kinematics Solver of their choice for that specific robot. For example, you can use a different solver that is more efficient by replacing with the following:
+```yaml
+panda_arm:
+  kinematics_solver: bio_ik/BioIKKinematicsPlugin
+  kinematics_solver_search_resolution: 0.005
+  kinematics_solver_timeout: 0.005
+  kinematics_solver_attempts: 1.0
+```
