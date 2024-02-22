@@ -39,7 +39,7 @@
 
 0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation)
 1. [Implement Forward Kinematics](https://github.com/LCAS/RBT1001/wiki/Implement-Forward-Kinematics-and-Coordinate-Transforms)
-2. [Use MoveIt! for Inverse Kinematics](https://github.com/LCAS/RBT1001/wiki/Use-MoveIt!-for-Inverse-Kinematics) 
+2. [Use MoveIt! for Inverse Kinematics](https://github.com/LCAS/RBT1001/wiki/Use-MoveIt-2-for-Inverse-Kinematics) 
 
 ---
 ### Week 5:
