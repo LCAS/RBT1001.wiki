@@ -38,7 +38,7 @@
 #### Programming robots in ROS (PC based - INB1101)
 
 1. [Implement Forward Kinematics](https://github.com/LCAS/RBT1001/wiki/Implement-Forward-Kinematics-and-Coordinate-Transforms)
-2. Implement a numeric solution (iterative) to the inverse kinematics problem. 
+2. [Use MoveIt! for Inverse Kinematics](https://github.com/LCAS/RBT1001/wiki/Use-MoveIt!-for-Inverse-Kinematics) 
 
 ---
 ### Week 5:
