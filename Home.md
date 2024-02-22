@@ -37,7 +37,7 @@
 ### Week 4:
 #### Programming robots in ROS (PC based - INB1101)
 
-1. Implement the kinematic 6 DOF solutions from previous week with Python/ROS, using geometric approach and DH.
+1. [Implement Forward Kinematics](https://github.com/LCAS/RBT1001/wiki/Implement-Forward-Kinematics-and-Coordinate-Transforms)
 2. Implement a numeric solution (iterative) to the inverse kinematics problem. 
 
 ---
