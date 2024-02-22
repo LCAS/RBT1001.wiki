@@ -57,3 +57,5 @@ Once a configuration for the robot end effect is provided, it can search for an 
   }
 ```
 Note that the solution cannot always be found, because it uses a numerical method based on Newton's Method.
+
+You can run this code by launching: `ros2  launch moveit2_tutorials robot_model_and_robot_state_tutorial.launch.py`
