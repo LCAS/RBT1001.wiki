@@ -43,22 +43,22 @@
 
 ---
 ### Week 5:
+#### Programming and control of robotic manipulator: Programming industrial robot (Lab based  - INB0104)
+*NOTE: Bring your own laptop!*
+
+0. Health and Safety Induction
+1. Interfacing with a real robot - TIAGo Mobile manipulator
+2. Monitoring the robot state
+3. Sending joint trajectory commands
+
+---
+### Week 6:
 #### Differential kinematics and Planning (Tutorial - INB1101)
 *NOTE: Bring pen and paper!*
 
 1. Derive Jacobian matrices for 2, 3 and 6 DOF arms.
 2. Trajectory planning with 2 and 6 DOF arms.
 3. Implementation of trajectory planning for a 6 DOF robot. 
-
----
-### Week 6:
-#### Programming and control of robotic manipulator: Programming industrial robot (Lab based  - INB0104)
-*NOTE: Bring your own laptop!*
-
-0. Health and Safety Induction
-1. Interfacing with a real robot - FANUC CR-7iA
-2. Trajectory planning
-3. Using the gripper
 
 ---
 ### Week 7:
