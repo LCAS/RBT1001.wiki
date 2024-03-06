@@ -44,7 +44,6 @@
 ---
 ### Week 5:
 #### Programming and control of robotic manipulator: Programming industrial robot (Lab based  - INB0104)
-*NOTE: Bring your own laptop!*
 
 0. Health and Safety Induction
 1. Interfacing with a real robot - TIAGo Mobile manipulator
@@ -63,7 +62,6 @@
 ---
 ### Week 7:
 #### Design a control program for a robotic manipulator in different coordinate frames (Lab based  - INB0104)
-*NOTE: Bring your own laptop!*
  
 1. Implement a control algorithm for the FANUC CR-7iA
 2. Using external sensors.  
