@@ -22,8 +22,10 @@ TODO
 8.When asks for "Start the previusly used..." select "Yes"; then filter and select the ROS topic `/joint_states`; click Okay.
   
   TODO
-9. At this point, you should see two plots that are showing the position (top plot) and velocity (bottom plot) of all the robot arm joints. If the plot does not update in real-time click the "Start" button on the left-hand side. 
+9. At this point, you should see two plots that are showing the position (top plot) and velocity (bottom plot) of all the robot arm joints. Increase the buffer size to 15 seconds on the left side bar. If the plot does not update in real-time click the "Start" button on the left-hand side. 
 
 TODO
 
-10. Launch again the "Wave" and "Home" commands (**One at a time**) and check the joint position and velocity trajectories.
+10. Launch again the "Wave" and "Home" commands (**One at a time**) and check the joint position and velocity trajectories. You can click the pause icon (not the "Stop" button) to pause the data stream and better observe the recorded data.
+
+TODO
