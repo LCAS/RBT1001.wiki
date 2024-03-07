@@ -65,7 +65,9 @@ Now you are going to learn how to send commands programmatically using ROS in py
 ```
 
  This program sends two consecutive commands to be executed at certain times from the start. Note that the second has zero velocity, because it represents the end of the trajectory and we want to stop there.
+
 3. Launch it again with the plotting running and pause the plot to see the trajectories.
+
 4. Try increasing the `arm_7_joint` value to 2.0 for the `target_point` and increase the times to 10 and 20 seconds for the intermediate and final point respectively. Also, increase the Buffer to 25 in the plotting software to be able to plot the entire trajectory. Save and launch the code again, while looking at the plot.
 
  
