@@ -4,31 +4,40 @@
 1. Open a new terminal in VSCode
 2. Check that you can in fact *ping* the robot: `ping 10.68.0.1`. If this is not successful, please check your eth connection or restart the network manager.
 3. Launch the connection script: `./src/week5/scripts/connect_tiago.sh 89 1`. If it is successful, you should see the following output:
+  
+    ![Screenshot from 2024-03-07 10-43-27](https://github.com/LCAS/RBT1001/assets/7307164/b0c0dcb7-ed1c-4b7b-aa19-0260dd51d3bd)
 
-   TODO
+
 4. Open a new terminal, and launch: `sr1 && roslaunch plotjuggler_ros plotjuggler.launch`.
 5. Open the the VNC window in a browser, and you should see the following:
-  
- TODO
+    
+    ![Screenshot from 2024-03-07 10-49-57](https://github.com/LCAS/RBT1001/assets/7307164/81b822a5-521c-41bc-8d13-e1ef09173ec9)
+
 6. Click "Cancel" and the plotting interface will appear (right-click on the right bottom panel and "Maximize" the window to see if properly):
    
-TODO
+    ![Screenshot from 2024-03-07 10-51-01](https://github.com/LCAS/RBT1001/assets/7307164/60658460-3a39-4623-b221-50b6b0fb45f4)
 
    **Note: if the plot area is all black like in the picture above, open "App" > "Preferences" and disable "OpenGL". Then close and relaunch the application again.**
 7. Click on the "Load data window/plots layout" icon on the top-left side, and load the configuration file `/workspaces/RBT1001/src/week5/config/plots_conf.xml`
 
-TODO
+    ![Screenshot from 2024-03-07 10-51-52](https://github.com/LCAS/RBT1001/assets/7307164/c59301ec-1912-4614-942c-f
+    ![Screenshot from 2024-03-07 10-52-09](https://github.com/LCAS/RBT1001/assets/7307164/8248c85b-45c6-420b-9a62-fc7bf5b550de)
+836110354ac)
+
 
 8.When asks for "Start the previusly used..." select "Yes"; then filter and select the ROS topic `/joint_states`; click Okay.
   
-  TODO
+ 
+   ![Screenshot from 2024-03-07 10-52-31](https://github.com/LCAS/RBT1001/assets/7307164/3b52f77d-aa97-4de5-8e8b-d12698e11956)
+
 9. At this point, you should see two plots that are showing the position (top plot) and velocity (bottom plot) of all the robot arm joints. Increase the buffer size to 15 seconds on the left side bar. If the plot does not update in real-time click the "Start" button on the left-hand side. 
 
-TODO
+   ![Screenshot from 2024-03-07 11-02-23](https://github.com/LCAS/RBT1001/assets/7307164/c98fed26-d60c-49bf-9c5f-e5911c4f3a77)
 
 10. Launch again the "Wave" and "Home" commands (**One at a time**) and check the joint position and velocity trajectories. You can click the pause icon (not the "Stop" button) to pause the data stream and better observe the recorded data.
+   
+    ![Screenshot from 2024-03-07 11-14-18](https://github.com/LCAS/RBT1001/assets/7307164/d411024c-8959-45f3-9d19-55b91bb09e9b)
 
-TODO
 
 ## Send joint arm commands to the robot
 Now you are going to learn how to send commands programmatically using ROS in python.
