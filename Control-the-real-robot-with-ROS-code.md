@@ -25,3 +25,5 @@ TODO
 9. At this point, you should see two plots that are showing the position (top plot) and velocity (bottom plot) of all the robot arm joints. If the plot does not update in real-time click the "Start" button on the left-hand side. 
 
 TODO
+
+10. Launch again the "Wave" and "Home" commands (**One at a time**) and check the joint position and velocity trajectories.
