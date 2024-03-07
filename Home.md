@@ -48,7 +48,7 @@
 0. Health and Safety Induction
 1. [Interfacing with a real robot - TIAGo Mobile manipulator](https://github.com/LCAS/RBT1001/wiki/Connect-to-the-real-robot)
 2. [Control the robot from ROS code](https://github.com/LCAS/RBT1001/wiki/Control-the-real-robot-with-ROS-code)
-3. [Implement control trajectories]()
+3. [Implement control trajectories](https://github.com/LCAS/RBT1001/wiki/Implement-Trajectories-with-ROS)
 
 ---
 ### Week 6:
