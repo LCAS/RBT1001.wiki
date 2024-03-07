@@ -1,5 +1,5 @@
 
-## Visualising the Joint state in real-time
+## Visualising the Joints state
 
 1. Open a new terminal in VSCode
 2. Check that you can in fact *ping* the robot: `ping 10.68.0.1`. If this is not successful, please check your eth connection or restart the network manager.
@@ -29,3 +29,43 @@ TODO
 10. Launch again the "Wave" and "Home" commands (**One at a time**) and check the joint position and velocity trajectories. You can click the pause icon (not the "Stop" button) to pause the data stream and better observe the recorded data.
 
 TODO
+
+## Send joint arm commands to the robot
+Now you are going to learn how to send commands programmatically using ROS in python.
+
+1. Open the script `src/week5/scripts/joint_command.py` in the editor, and launch it from the terminal: `python3 /workspaces/RBT1001/src/week5/scripts/joint_command.py`
+2. Observe the code for defining a point in the joint space:
+```python
+        # create joint msg
+        msg = JointTrajectory()
+        msg.joint_names = [
+            "arm_1_joint",
+            "arm_2_joint",
+            "arm_3_joint",
+            "arm_4_joint",
+            "arm_5_joint",
+            "arm_6_joint",
+            "arm_7_joint"
+        ]
+        # define our target point
+        target_point = JointTrajectoryPoint()
+        target_point.positions = [
+            initial_state.position[0],
+            initial_state.position[1],
+            initial_state.position[2],
+            initial_state.position[3],
+            initial_state.position[4],
+            initial_state.position[5],
+            1.0  # << we are just modifying one joint value, the previous ones remain in the initial configuration
+        ]
+        target_point.velocities = [0.0] * 7
+        target_point.velocities[-1] = 0.5  # << all velocities are 0 but the joint we want to move
+        target_point.accelerations = [0.0] * 7 # << all accelerations are zero
+        target_point.time_from_start.sec = 3  # << we are asking to arrive at desired point at 3 seconds from start
+```
+
+ This program sends two consecutive commands to be executed at certain times from the start. Note that the second has zero velocity, because it represents the end of the trajectory and we want to stop there.
+3. Launch it again with the plotting running and pause the plot to see the trajectories.
+4. Try increasing the `arm_7_joint` value to 2.0 for the `target_point` and increase the times to 10 and 20 seconds for the intermediate and final point respectively. Also, increase the Buffer to 25 in the plotting software to be able to plot the entire trajectory. Save and launch the code again, while looking at the plot.
+
+ 
