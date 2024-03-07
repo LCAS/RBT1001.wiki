@@ -35,7 +35,8 @@ The arm is 7 DOF, with the last 3 joints part of a spherical wrist.
 1. Check that the setup step above has terminated and the webcontainer is up and running.
 2. Open all the intruction pages for this workshop in multiple tabs in your browser now, you will not have internet connection anymore after the next step.
 2. Disconnect the ethernet cable of your PC and insert it in an available port in the eth switch connected to the robot.
-3. Open a new browser tab, and type the following address: http://10.68.0.1:8080. **!!Don't press any button if not explicitly requested by the instructions or the lecturer!!**
+3. Open a new browser tab, and type the following address: http://10.68.0.1:8080. 
+4. Browse the various panels (left sidebar) but **don't press any other button if not explicitly requested by the instructions or the lecturer!!**.
 
 This interface enables you to monitor the state of the robot and perform diagnostic tasks.
 
