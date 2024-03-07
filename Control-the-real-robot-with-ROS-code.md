@@ -70,4 +70,13 @@ Now you are going to learn how to send commands programmatically using ROS in py
 
 4. Try increasing the `arm_7_joint` value to 2.0 for the `target_point` and increase the times to 10 and 20 seconds for the intermediate and final point respectively. Also, increase the Buffer to 25 in the plotting software to be able to plot the entire trajectory. Save and launch the code again, while looking at the plot.
 
+5. Modify the code to reproduce the "Wave" trajectory by setting the following points (you can approximate the values to 2 decimal points):
+  ```yaml
+        positions: [0.09, -0.679638896132783, -3.1087325315620733, 2.0882339360702575, -1.1201172410014792, -0.031008601325809293, -2.0,
+                    0.09, -0.7354151774072313, -2.939624246421942, 1.8341256735249563, -1.1201355028397157, -0.031008601325809293, -2.0,
+                    0.09, -0.7231278283145929, -2.9385504456273295, 2.18, -1.1201355028397157, -0.031008601325809293, -2.04,
+                    0.09, -0.7354151774072313, -2.939624246421942, 1.8341256735249563, -1.1201355028397157, -0.031008601325809293, -2.0]
+        times_from_start: [3, 6, 9, 12]
+  ```
+6. When you have finished, ask the lecturer to look at the code and give you permission to execute it. Observe the plots and pause it once the movement has finished.
  
