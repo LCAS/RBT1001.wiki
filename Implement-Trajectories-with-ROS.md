@@ -16,3 +16,6 @@ This will generate the position and velocity trajectories to move from point A t
    a. resetting the `arm_7_joint` position equal to 0.0 from the robot web interface.
    b. running: `python3 src/week5/scripts/trajectory.py exec`.
 5. Compare the trajectory you have defined with the one that is actually executed by the controller.
+
+![Screenshot from 2024-03-07 14-35-36](https://github.com/LCAS/RBT1001/assets/7307164/72aeaed5-ec02-4bbd-824e-4c4b59f60451)
+![Screenshot from 2024-03-07 14-35-59](https://github.com/LCAS/RBT1001/assets/7307164/841e9e20-75fb-42a3-8dc6-6573ceb9679d)
