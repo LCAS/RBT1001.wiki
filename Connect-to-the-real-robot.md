@@ -46,7 +46,7 @@ The control panel allow you to view in real-time the state of the joints of the 
 2. Notice how the head joints move due to the "Alive" default behaviour
 3. Try changing the joint angles of the last the joints (**!!alternate between your colleagues and do not send commands at the same time!!**)
 
-The internal joint controller checks that the joint limits of the command sent are respected and checks for **self-collisions**, but not for collisions with obstacles. If the command sent violates any limit or collision constraints it is not executed.
+The internal joint controller checks that the joint limits of the command sent are respected and **checks for self-collisions but not for collisions with obstacles**. If the command sent violates any limit or collision constraints it is not executed.
 
 
  
