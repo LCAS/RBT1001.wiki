@@ -22,8 +22,8 @@ Then:
 ## 1. TIAGo - mobile manipulator
 The robot has a mobile base allowing it to navigate in an environment, an arm for manipulation tasks and various human-robot interaction capabilities.
 
-<img width="450" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/6e4b3bda-5f20-4f48-a182-effde780d6d3">
-<img width="659" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/74c953ab-43e1-435e-948c-825062511237">
+<img width="350" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/6e4b3bda-5f20-4f48-a182-effde780d6d3">
+<img width="559" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/74c953ab-43e1-435e-948c-825062511237">
 
 The arm is 7 DOF, with the last 3 joints part of a spherical wrist.
 
