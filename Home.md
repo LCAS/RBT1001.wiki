@@ -45,7 +45,6 @@
 ### Week 5:
 #### Programming and control of robotic manipulator: Programming industrial robot (Lab based  - INB0104)
 
-0. Health and Safety Induction
 1. [Interfacing with a real robot - TIAGo Mobile manipulator](https://github.com/LCAS/RBT1001/wiki/Connect-to-the-real-robot)
 2. [Control the robot from ROS code](https://github.com/LCAS/RBT1001/wiki/Control-the-real-robot-with-ROS-code)
 3. [Implement control trajectories](https://github.com/LCAS/RBT1001/wiki/Implement-Trajectories-with-ROS)
