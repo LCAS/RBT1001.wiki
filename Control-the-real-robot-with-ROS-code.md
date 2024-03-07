@@ -11,7 +11,7 @@
 4. Open a new terminal, and launch: `sr1 && roslaunch plotjuggler_ros plotjuggler.launch`.
 5. Open the the VNC window in a browser, and you should see the following:
     
-    ![Screenshot from 2024-03-07 10-49-57](https://github.com/LCAS/RBT1001/assets/7307164/81b822a5-521c-41bc-8d13-e1ef09173ec9)
+    <img width="450" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/81b822a5-521c-41bc-8d13-e1ef09173ec9">
 
 6. Click "Cancel" and the plotting interface will appear (right-click on the right bottom panel and "Maximize" the window to see if properly):
    
@@ -20,15 +20,15 @@
    **Note: if the plot area is all black like in the picture above, open "App" > "Preferences" and disable "OpenGL". Then close and relaunch the application again.**
 7. Click on the "Load data window/plots layout" icon on the top-left side, and load the configuration file `/workspaces/RBT1001/src/week5/config/plots_conf.xml`
 
-    ![Screenshot from 2024-03-07 10-51-52](https://github.com/LCAS/RBT1001/assets/7307164/c59301ec-1912-4614-942c-f
-    ![Screenshot from 2024-03-07 10-52-09](https://github.com/LCAS/RBT1001/assets/7307164/8248c85b-45c6-420b-9a62-fc7bf5b550de)
-836110354ac)
+   <img width="250" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/3b65c97b-bedf-425c-ba1d-a9acd0080320">
+   
+   <img width="650" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/8248c85b-45c6-420b-9a62-fc7bf5b550de">
 
 
 8.When asks for "Start the previusly used..." select "Yes"; then filter and select the ROS topic `/joint_states`; click Okay.
   
  
-   ![Screenshot from 2024-03-07 10-52-31](https://github.com/LCAS/RBT1001/assets/7307164/3b52f77d-aa97-4de5-8e8b-d12698e11956)
+   <img width="650" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/3b52f77d-aa97-4de5-8e8b-d12698e11956">
 
 9. At this point, you should see two plots that are showing the position (top plot) and velocity (bottom plot) of all the robot arm joints. Increase the buffer size to 15 seconds on the left side bar. If the plot does not update in real-time click the "Start" button on the left-hand side. 
 
