@@ -49,7 +49,10 @@ The control panel allow you to view in real-time the state of the joints of the 
 
 The internal joint controller checks that the joint limits of the command sent are respected and **checks for self-collisions but not for collisions with obstacles**. If the command sent violates any limit or collision constraints it is not executed.
 
-
+### Execute a pre-defined trajectory
+1. Open the "Movements" tab.
+2. **One at a time** launch  "Wave" command.
+3. **One at a time** launch the "Home" command to send the arm to the starting position.
  
 
 
