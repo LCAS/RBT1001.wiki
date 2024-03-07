@@ -1,0 +1,54 @@
+In this workshop you are going to use a real manipulator and control it with your implemented code. 
+
+## 0. Setup - NOTE: Slightly different than usual! 
+### If you are cloning for the first time:
+**If you are on a Windows PC the following two additional steps are required:**
+
+   - Open a terminal(e.g., window's powershell), type `git config --global core.autocrlf false` and press Enter
+   - Make sure docker is running by launching the docker desktop application
+
+Then:
+1. Open a terminal (e.g., window's powershell)
+2. Execute the following command: `git clone -b tiago https://github.com/LCAS/RBT1001.git`
+
+### If you already have a local copy:
+1. Open a terminal (e.g., window's powershell)
+2. Locate and move to the RBT1001 folder on your system; e.g. `cd /home/computing/RBT1001`
+3. Pull the latest changes: `git pull`
+4. **Checkout the tiago branch `git checkout tiago`**
+
+### Now you should launch the webcontainer on VSCode as usual (https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation#2-open-the-ros2-container)
+
+## 1. TIAGo - mobile manipulator
+The robot has a mobile base allowing it to navigate in an environment, an arm for manipulation tasks and various human-robot interaction capabilities.
+
+<img width="450" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/6e4b3bda-5f20-4f48-a182-effde780d6d3">
+<img width="659" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/74c953ab-43e1-435e-948c-825062511237">
+
+The arm is 7 DOF, with the last 3 joints part of a spherical wrist.
+
+### See some examples from University of Lincoln Robotics Competition Team with TIAGo Robot:
+<a href="https://youtu.be/zEL17HMVihI/" target="_blank">![Screenshot from 2024-03-07 09-05-08](https://github.com/LCAS/RBT1001/assets/7307164/c5a4b2dd-fbd3-477a-87cc-27a9908560bc)</a>
+
+### Open the robot control interface
+
+1. Check that the setup step above has terminated and the webcontainer is up and running.
+2. Open all the intruction pages for this workshop in multiple tabs in your browser now, you will not have internet connection anymore after the next step.
+2. Disconnect the ethernet cable of your PC and insert it in an available port in the eth switch connected to the robot.
+3. Open a new browser tab, and type the following address: http://10.68.0.1:8080. **!!Don't press any button if not explicitly requested by the instructions or the lecturer!!**
+
+This interface enables you to monitor the state of the robot and perform diagnostic tasks.
+
+### Move the robot joints 
+The control panel allow you to view in real-time the state of the joints of the robot and to move them singularly.
+
+1. Open the "Control Joint" tab from the left sidebar
+2. Notice how the head joints move due to the "Alive" default behaviour
+3. Try changing the joint angles of the last the joints (**!!alternate between your colleagues and do not send commands at the same time!!**)
+
+The internal joint controller checks that the joint limits of the command sent are respected and checks for **self-collisions**, but not for collisions with obstacles. If the command sent violates any limit or collision constraints it is not executed.
+
+
+ 
+
+
