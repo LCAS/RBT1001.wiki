@@ -49,10 +49,37 @@ The control panel allow you to view in real-time the state of the joints of the 
 
 The internal joint controller checks that the joint limits of the command sent are respected and **checks for self-collisions but not for collisions with obstacles**. If the command sent violates any limit or collision constraints it is not executed.
 
-### Execute a pre-defined trajectory
+### Execute a scripted trajectory
 1. Open the "Movements" tab.
 2. **One at a time** launch  "Wave" command.
 3. **One at a time** launch the "Home" command to send the arm to the starting position.
  
-
+These scripted trajectories are simply defined as sequences of joint states positions:
+```yaml
+      home:
+        joints: [torso_lift_joint, arm_1_joint,
+        arm_2_joint, arm_3_joint, arm_4_joint, arm_5_joint,
+        arm_6_joint, arm_7_joint]
+        positions: [0.25, 0.20, 0.35, -0.20, 1.94, -1.57, 1.37, 0.0,
+                    0.18, 0.20, -1.34, -0.20, 1.94, -1.57, 1.37, 0.0,
+                    0.15, 0.20, -1.34, -0.20, 1.94, -1.57, 1.37, 0.0]
+        times_from_start: [0.5, 4.0, 7.0]
+        meta:
+          name: Home
+          usage: demo
+          description: 'Go home'
+      wave:
+        joints: [arm_1_joint,
+        arm_2_joint, arm_3_joint, arm_4_joint,
+        arm_5_joint, arm_6_joint, arm_7_joint]
+        positions: [0.09, -0.679638896132783, -3.1087325315620733, 2.0882339360702575, -1.1201172410014792, -0.031008601325809293, -2.0,
+                    0.09, -0.7354151774072313, -2.939624246421942, 1.8341256735249563, -1.1201355028397157, -0.031008601325809293, -2.0,
+                    0.09, -0.7231278283145929, -2.9385504456273295, 2.18, -1.1201355028397157, -0.031008601325809293, -2.04,
+                    0.09, -0.7354151774072313, -2.939624246421942, 1.8341256735249563, -1.1201355028397157, -0.031008601325809293, -2.0]
+        times_from_start: [0.0, 1.0, 2.0, 3.0]
+        meta:
+          name: Wave
+          usage: demo
+          description: 'wave'
+```
 
