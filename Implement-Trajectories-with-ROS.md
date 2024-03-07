@@ -12,4 +12,7 @@ This will generate the position and velocity trajectories to move from point A t
 1. open the script `src/week5/scripts/trajectory.py` in the editor.
 2. Implement the Trapezoidal trajectory as described in the lecture. The code takes in input the initial and final joint position $q_0$ and $q_f$, the total time $t_f$, the maximum velocity $qd_max$ and the number of interpolation points we want to use.
 3. Once you have finished, you can run the code by executing: `python3 src/week5/scripts/trajectory.py`. This will plot the joint values and velocities of your trajectory.
-4. If you are satisfied, you can test it on the real robot by running: `python3 src/week5/scripts/trajectory.py exec`.
+4. If you are satisfied, you can test it on the real robot by 
+   a. resetting the `arm_7_joint` position equal to 0.0 from the robot web interface.
+   b. running: `python3 src/week5/scripts/trajectory.py exec`.
+5. Compare the trajectory you have defined with the one that is actually executed by the controller.
