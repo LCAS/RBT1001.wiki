@@ -79,4 +79,6 @@ Now you are going to learn how to send commands programmatically using ROS in py
         times_from_start: [3, 6, 9, 12]
   ```
 6. When you have finished, ask the lecturer to look at the code and give you permission to execute it. Observe the plots and pause it once the movement has finished.
+
+7. What is the problem with this approach? Did the arm perform any strange/unwanted movements? Why?
  
