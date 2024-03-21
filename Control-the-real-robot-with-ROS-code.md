@@ -2,14 +2,8 @@
 ## Visualising the Joints state
 
 1. Open a new terminal in VSCode
-2. Check that you can in fact *ping* the robot: `ping 10.68.0.1`. If this is not successful, please check your eth connection or restart the network manager.
-3. Launch the connection script: `./src/week5/scripts/connect_tiago.sh 89 1`. If it is successful, you should see the following output:
-  
-    ![Screenshot from 2024-03-07 10-43-27](https://github.com/LCAS/RBT1001/assets/7307164/b0c0dcb7-ed1c-4b7b-aa19-0260dd51d3bd)
-
-
-4. Open a new terminal, and launch: `sr1 && roslaunch plotjuggler_ros plotjuggler.launch`.
-5. Open the the VNC window in a browser, and you should see the following:
+2. Check that you can in fact *ping* the robot: `ping tiago-89c.network.uni`. If this is not successful, please check your eth connection or restart the network manager.
+3. Launch the connection script for visualisation: `./src/week5/scripts/connect_viz.sh`. If it is successful, and you should see the following on your VNC window:
     
     <img width="450" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/81b822a5-521c-41bc-8d13-e1ef09173ec9">
 
@@ -40,6 +34,15 @@
 
 
 ## Send joint arm commands to the robot
+
+**NOTE: robot commands can be sent only from one dedicated PC in the lab, one at a time.**
+
+**Every time we ask you to control the robot with your code, you need to:**
+
+   1. **test it does not fail on your PC;**
+   2. **copy your script to a usb drive and give it to the lecturer;**
+   3. **the lecturer will check your code and execute it on the dedicated PC.**
+
 Now you are going to learn how to send commands programmatically using ROS in python.
 
 1. Open the script `src/week5/scripts/joint_command.py` in the editor, and launch it from the terminal: `python3 /workspaces/RBT1001/src/week5/scripts/joint_command.py`
