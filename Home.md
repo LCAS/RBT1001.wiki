@@ -43,7 +43,7 @@
 
 ---
 ### Week 5:
-#### Programming and control of robotic manipulator: Programming industrial robot (Lab based  - INB0104)
+#### Programming and control of a real robotic manipulator (Lab based  - INB1101)
 
 1. [Interfacing with a real robot - TIAGo Mobile manipulator](https://github.com/LCAS/RBT1001/wiki/Connect-to-the-real-robot)
 2. [Control the robot from ROS code](https://github.com/LCAS/RBT1001/wiki/Control-the-real-robot-with-ROS-code)
@@ -60,10 +60,9 @@
 
 ---
 ### Week 7:
-#### Design a control program for a robotic manipulator in different coordinate frames (Lab based  - INB0104)
+#### Review of: Programming and control of a real robotic manipulator (Lab based  - INB1101)
  
-1. Implement a control algorithm for the FANUC CR-7iA
-2. Using external sensors.  
+1. [Review of week 5](https://github.com/LCAS/RBT1001/wiki/Home#week-5)  
 
 ---
 ### Week 8:
