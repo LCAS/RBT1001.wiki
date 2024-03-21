@@ -17,6 +17,10 @@ Then:
 3. Pull the latest changes: `git pull`
 4. **Checkout the tiago branch `git checkout tiago`**
 
+### Open VSCode and when it asks for the selection of the devcontainer to build select `lcas-ros2-teaching-tiago-viz`.
+![Screenshot from 2024-03-21 15-03-07](https://github.com/LCAS/RBT1001/assets/7307164/ffbb4764-d2d0-4aa5-8c47-a06c926d2a0b)
+
+
 ### Now you should launch the webcontainer on VSCode as usual (https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation#2-open-the-ros2-container)
 
 ## 1. TIAGo - mobile manipulator
