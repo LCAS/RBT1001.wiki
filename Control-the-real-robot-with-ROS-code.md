@@ -3,7 +3,7 @@
 
 1. Open a new terminal in VSCode
 2. Check that you can in fact *ping* the robot: `ping tiago-89c.network.uni`. If this is not successful, please check your eth connection or restart the network manager.
-3. Launch the connection script for visualisation: `./src/week5/scripts/connect_viz.sh`. If it is successful, and you should see the following on your VNC window:
+3. Launch the connection script for visualisation: `./src/week6/scripts/connect_viz.sh`. If it is successful, and you should see the following on your VNC window:
     
     <img width="450" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/81b822a5-521c-41bc-8d13-e1ef09173ec9">
 
@@ -12,7 +12,7 @@
     ![Screenshot from 2024-03-07 10-51-01](https://github.com/LCAS/RBT1001/assets/7307164/60658460-3a39-4623-b221-50b6b0fb45f4)
 
    **Note: if the plot area is all black like in the picture above, open "App" > "Preferences" and disable "OpenGL". Then close and relaunch the application again.**
-7. Click on the "Load data window/plots layout" icon on the top-left side, and load the configuration file `/workspaces/RBT1001/src/week5/config/plots_conf.xml`
+7. Click on the "Load data window/plots layout" icon on the top-left side, and load the configuration file `/workspaces/RBT1001/src/week6/config/plots_conf.xml`
 
    <img width="250" alt="image" src="https://github.com/LCAS/RBT1001/assets/7307164/3b65c97b-bedf-425c-ba1d-a9acd0080320">
    
@@ -45,7 +45,7 @@
 
 Now you are going to learn how to send commands programmatically using ROS in python.
 
-1. Open the script `src/week5/scripts/joint_command.py` in the editor, and launch it from the terminal: `python3 /workspaces/RBT1001/src/week5/scripts/joint_command.py`
+1. Open the script `src/week6/scripts/joint_command.py` in the editor, and launch it from the terminal: `python3 /workspaces/RBT1001/src/week6/scripts/joint_command.py`
 2. Observe the code for defining a point in the joint space:
 ```python
         # create joint msg
