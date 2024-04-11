@@ -1,0 +1,25 @@
+
+## Setup
+
+ 1. Open a terminal and move to the RBT1001 folder; e.g.: `cd ~/RBT1001`
+ 2. `git checkout tiago-gazebo`
+ 3. Now open the folder in VSCode and launch the webcontainer as usual.
+
+## Starting the simulation
+
+1. Open a terminal and launch `ros2 launch tiago_gazebo tiago_gazebo.launch.py`
+2. Open the noVNC window with your browser.
+
+The above command launches an simulation of the entire robot system, including its kinematics, dynamics and collisions. From the gazebo window you can see a rendering of the robot, the world and the lidar sensor.
+![Screenshot from 2024-04-11 09-13-11](https://github.com/LCAS/RBT1001/assets/7307164/e379b6d8-d608-4e9c-9d22-0a86f2ee60ff)
+
+On the left bar, you can see all the elements that are simulated in the current world. Elements include the robot, but also physical characteristics of the world such as gravity, the magnetic field, wind and the sun light. Gazebo allows you to modify these elements and to add more as you wish.
+
+##   
+
+
+
+**After every trajectory execution, you can reset the robot arm position by moving it to a pre-defined position such as `home` or `unfold_arm` by (example to send to `home` configuration):** 
+```bash
+ros2 action send_goal /play_motion2 play_motion2_msgs/action/PlayMotion2 '{motion_name: home}'
+```
