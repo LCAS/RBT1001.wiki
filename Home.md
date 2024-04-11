@@ -72,18 +72,19 @@
 
 ---
 ### Week 9:
-#### Robot dynamics (Tutorial - INB1101)
-*NOTE: Bring pen and paper!*
+#### Joint trajectory from a Cartesian goal position
 
 ---
 ### Week 10:
-#### Modelling dynamics of robotic manipulator (PC based - INB1101)
+#### Putting everything together: integrating vision and using the gripper
 
 ---
 ### Week 11:
-#### Workshop 11: Modelling and control mobile robot (PC based - INB1101)
+#### 
 
 ---
 ### Week 12:
-#### Course review (Tutorial - INB1101) / Modelling and control UAV (PC based - INB1101)
+#### Robot dynamics (Tutorial - INB1101)
+*NOTE: Bring pen and paper!*
+
 
