@@ -68,7 +68,7 @@
 ### Week 8:
 #### Robot simulation and programming (PC based - INB1101)
 
-1. ROS2 + Gazebo
+1. [ROS2 + Gazebo](https://github.com/LCAS/RBT1001/wiki/ROS2-and--Gazebo)
 
 ---
 ### Week 9:
