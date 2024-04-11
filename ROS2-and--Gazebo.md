@@ -28,6 +28,7 @@ You have to work on the `week7/reach_configuration.py` script and add your code 
 1. assume that all the joints move with speed equal to the lowest maximum speed of all joints,
 2. find the joint with the maximum distance from the current,
 3. compute the trapezoidal trajectory as a sequence of points, so that all the joints finish execution at the same time.
+4. pay attention to whether a trapezoidal trajectory can be found for each joint and change the trajectory time and number of points accordingly for that specific joint.
 
 
 **After every trajectory execution, you can reset the robot arm position by moving it to a pre-defined position such as `home` or `unfold_arm` by (example to send to `home` configuration):** 
