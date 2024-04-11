@@ -23,7 +23,7 @@ python3 src/week7/scripts/joint_command.py
 
 ## Implement a complete joint trajectory planner for the arm
 
-You have to work on the `week7/reach_configuration.py` script and add your code where you see #TODO.
+You have to work on the `week7/reach_configuration.py` script and add your code where you see `#TODO`.
 
 1. assume that all the joints move with speed equal to the lowest maximum speed of all joints,
 2. find the joint with the maximum distance from the current,
