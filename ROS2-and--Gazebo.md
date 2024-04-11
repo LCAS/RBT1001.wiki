@@ -15,7 +15,13 @@ The above command launches an simulation of the entire robot system, including i
 
 On the left bar, you can see all the elements that are simulated in the current world. Elements include the robot, but also physical characteristics of the world such as gravity, the magnetic field, wind and the sun light. Gazebo allows you to modify these elements and to add more as you wish.
 
-##   
+You can try executing the scripts from the previous week and see that they move the robot arm as expected, for example:
+
+```bash
+python3 src/week7/scripts/joint_command.py
+```
+
+## Implement a complete joint trajectory planner for the arm
 
 You have to work on the `week7/reach_configuration.py` script and add your code where you see #TODO.
 
