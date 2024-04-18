@@ -72,13 +72,15 @@
 
 ---
 ### Week 9:
-#### Joint trajectory from a Cartesian goal position
+#### Joint trajectory
 1. [ROS2 + Gazebo + Joint Trajectory Planning](https://github.com/LCAS/RBT1001/wiki/ROS2---Gazebo---Joint-Trajectory-Planning)
 2. [Implement inverse kinematics](https://github.com/LCAS/RBT1001/wiki/Implement-inverse-kinematic-for-the-tiago-arm)
 
 ---
 ### Week 10:
-#### Putting everything together: integrating vision and using the gripper
+#### Using the gripper and putting everything together
+1.  
+2.
 
 ---
 ### Week 11:
@@ -86,7 +88,5 @@
 
 ---
 ### Week 12:
-#### Robot dynamics (Tutorial - INB1101)
-*NOTE: Bring pen and paper!*
-
+#### 
 
