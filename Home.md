@@ -73,6 +73,8 @@
 ---
 ### Week 9:
 #### Joint trajectory from a Cartesian goal position
+1. [ROS2 + Gazebo + Joint Trajectory Planning](https://github.com/LCAS/RBT1001/wiki/ROS2---Gazebo---Joint-Trajectory-Planning)
+2. [Implement inverse kinematics]()
 
 ---
 ### Week 10:
