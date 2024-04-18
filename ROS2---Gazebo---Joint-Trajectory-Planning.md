@@ -27,6 +27,6 @@ You have to work on the `week8/reach_configuration.py` script.
 
 ![image](https://github.com/LCAS/RBT1001/assets/7307164/39139672-3b04-449c-a7e0-21a86f717d29)
 
-** Your Tasks**:
+**Your Tasks**:
 1. examine the code and check the implementation.
 2. Try changing the target position in the code and see if it can reach the desired configuration all the times.
