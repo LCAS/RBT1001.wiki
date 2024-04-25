@@ -58,7 +58,7 @@ The `example_assessment_task.py` code, contains an example of how to compute a j
 
 The code provided makes the following semplification assumptions:
 *  **`arm_1_link` is always oriented such that `x1` points intersects with the z axis of the objects in cosideration**.
-* **the third joint is fixed at pi/2**.
+* **the third joint is fixed at -pi**.
 * **the last three joints (the wrist joinst) are fixed at <0.0, 0.0, 0.0>**
 * **The previous three contraints, simplifies our 7 DOF problem to that of a 2 DOF revolute-revolute planar arm** by keeping all the links co-planar (they lie on the same plane), we can solve the problem by simply solving for `q2` and `q4`. In this case, `l1` is the distance from  `arm_2_link` to `arm_4_link` and  `l2` is the distance from  `arm_4_link` to the centre of the end-effector fingers.
 
