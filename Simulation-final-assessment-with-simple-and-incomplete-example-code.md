@@ -54,13 +54,25 @@ If you open the code `week9/scripts/example_assessment_task.py`, you will find a
 
 ![Image](https://github.com/LCAS/RBT1001/assets/7307164/fa3f0940-d5bd-4326-b7cf-77efc5abe058)
 
-### Note: The code does not take into account joint limits and self-collisions. 
-###  1. How would you improve it to consider limits and self-collisions? 
-###  2. How can you alternative joint configurations to achieve the task?
+The `example_assessment_task.py` code, contains an example of how to compute a joint configuration that touches an object. Since the tiago robot's arm is highly redundant, there are infinite configurations that can be found to achieve most of the end-effector poses. However, you do not necessarily need to use all the joints all the time and can fix some of them to a static configuration throughout the task.
+
+The code provided makes the following semplification assumptions:
+*  **`arm_1_link` is always oriented such that `x1` points intersects with the z axis of the objects in cosideration**.
+* **the third joint is fixed at pi/2**.
+* **the last three joints (the wrist joinst) are fixed at <0.0, 0.0, 0.0>**
+* **The previous three contraints, simplifies our 7 DOF problem to that of a 2 DOF revolute-revolute planar arm** by keeping all the links co-planar (they lie on the same plane), we can solve the problem by simply solving for `q2` and `q4`. In this case, `l1` is the distance from  `arm_2_link` to `arm_4_link` and  `l2` is the distance from  `arm_4_link` to the centre of the end-effector fingers.
+
+This is solved with the solution from the lecture:
+![Screenshot from 2024-04-25 15-31-23](https://github.com/LCAS/RBT1001/assets/7307164/9eca43af-43eb-4535-a17a-a29307be8d17)
+
+### Note: The code does not take into account joint limits and self-collisions.
+###  1. How would you improve it to consider limits and self-collisions? (joint limits are specified in the xacro files)
+###  2. How can you find alternative joint configurations to achieve the task?
 
 # Using the gripper
 
+For this assessment, you simply need to be able to open and close the gripper as atomic actions. This can be done by calling a ROS 2 action, as demonstrated in the `example_assessment_task.py` code.
 
 # Computing the trajectories
 
-Once you have found a suitable 
+Once you have found suitable joint configurations for the robot, you can generate joint trajectories from the current state to the desired state as we have done in [Week 8](https://github.com/LCAS/RBT1001/wiki/ROS2---Gazebo---Joint-Trajectory-Planning).
