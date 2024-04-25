@@ -79,8 +79,7 @@
 ---
 ### Week 10:
 #### Using the gripper and putting everything together
-1.  
-2.
+[Simulation of final assessment with simple and incomplete example code](https://github.com/LCAS/RBT1001/wiki/Simulation-final-assessment-with-simple-and-incomplete-example-code)
 
 ---
 ### Week 11:
