@@ -54,10 +54,10 @@
 ---
 
 ### Week 11 - 1 May 25:
-#### Mobile robotics in ROS (LIMO robot)
+#### Support for final project
 
 ---
 
 ### Week 12: - 8 May 25
-#### Support for final project
+#### Mobile robotics in ROS (LIMO robot)
 
