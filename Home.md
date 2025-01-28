@@ -27,7 +27,9 @@
 ##### 27 Feb 25
 
 ---
+*NO SESSION - Enhancement week: 6 Mar 25*
 
+---
 ### Week 6: Inverse kinematics implementation
 ##### 13 Mar 25
  
@@ -52,7 +54,9 @@
 ##### 10 Apr 25
 
 ---
+*NO SESSIONS - Easter break: 17 & 24 Apr 25*
 
+---
 ### Week 11: Support for final project
 ##### 1 May 25
 
