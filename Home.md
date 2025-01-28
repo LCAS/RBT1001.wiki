@@ -5,7 +5,7 @@
 
 ### Week 1: Introduction to ROS2
 ##### 30 Jan 25
-1. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation)
+1. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
 ---
 
 ### Week 2: Design a robotic system in ROS - part 1
