@@ -3,61 +3,61 @@
 
 ## Syllabus
 
-### Week 1 - 30 Jan 25:
-#### Introduction to ROS2
+### Week 1: Introduction to ROS2
+##### 30 Jan 25
 
 ---
 
-### Week 2 - 6 Feb 25:
-#### Design a robotic system in ROS - part 1
+### Week 2: Design a robotic system in ROS - part 1
+##### 6 Feb 25
 
 ---
 
-### Week 3 - 13 Feb 25:
-####  Design a robotic system in ROS - part 2
+### Week 3: Design a robotic system in ROS - part 2
+##### 13 Feb 25
 
 ---
 
-### Week 4 - 20 Feb 25:
-#### Direct kinematics pen&paper and implementation 
+### Week 4: Direct kinematics pen&paper and implementation 
+##### 20 Feb 25
 
 ---
 
-### Week 5 - 27 Feb 25:
-#### Inverse kinematics pen&paper and MoveIt solutions 
+### Week 5: Inverse kinematics pen&paper and MoveIt solutions 
+##### 27 Feb 25
 
 ---
 
-### Week 6 - 13 Mar 25:
-#### Inverse kinematics implementation
+### Week 6: Inverse kinematics implementation
+##### 13 Mar 25
  
+---
+
+### Week 7: Differential kinematics
+##### 20 Mar 25
 
 ---
 
-### Week 7 - 20 Mar 25:
-#### Differential kinematics
+### Week 8: ROS path planning (using existing algorithms)
+##### 27 Mar 25
 
 ---
 
-### Week 8 - 27 Mar 25:
-#### ROS path planning (using existing algorithms)
+### Week 9: Support for final project
+##### 3 Apr 25
 
 ---
 
-### Week 9 - 3 Apr 25:
-#### Support for final project
----
-
-### Week 10 - 10 Apr 25:
-#### Trajectory planning
+### Week 10: Trajectory planning
+##### 10 Apr 25
 
 ---
 
-### Week 11 - 1 May 25:
-#### Support for final project
+### Week 11: Support for final project
+##### 1 May 25
 
 ---
 
-### Week 12: - 8 May 25
-#### Mobile robotics in ROS (LIMO robot)
+### Week 12: Mobile robotics in ROS (LIMO robot)
+##### 8 May 25
 
