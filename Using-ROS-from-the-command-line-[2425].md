@@ -64,7 +64,6 @@ rqt_graph
 
 It shows you the nodes currently running, the topics that connects them and the topics directions.
 
-
 :arrow_forward: :desktop_computer: You can also list all the topics available with:
 ```bash
 ros2 topic list
@@ -88,7 +87,23 @@ Note that here we also need to specify the type of the message, and we have to f
 
 ## Other functionalities
 
-:arrow_forward: :desktop_computer: To check the arguments for a specific msg, you can launch:
+:arrow_forward: :desktop_computer: To check the definition (i.e. what fields/arguments it has) for a specific msg, you can launch:
 ```bash
 ros2 interface show geometry_msgs/msg/Twist
 ```
+--- 
+## Now explore the use topics to move a robot arm 
+:arrow_forward: :desktop_computer: Close all the previous ros nodes, open a new terminal and launch:
+```
+ros2 launch mecharm slider_control.launch.py
+```
+
+From the VNC window, you should see a 6 Degree Of Freedom (DOF) simulated robot with the controls to move each individual joint: 
+![image](https://github.com/user-attachments/assets/e964e7ed-6302-4e9c-b21a-d322855259ad)
+
+Now, using the ROS terminal functionalities explored above:
+1. :arrow_forward: :technologist: discover what topic is the slider window publishing to in order to move the robot;
+2. :arrow_forward: :technologist: check what is the message definition;
+3. :arrow_forward: :technologist: try to move the robot from a terminal command.
+
+ 
