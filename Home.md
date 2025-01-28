@@ -4,32 +4,32 @@
 ## Syllabus
 
 ### Week 1 - 30 Jan 25:
-#### Introduction to ROS2 (PC based - INB1101)
+#### Introduction to ROS2
 
 ---
 
 ### Week 2 - 6 Feb 25:
-#### Design a robotic system in ROS 1 (PC based - INB1101)
+#### Design a robotic system in ROS - part 1
 
 ---
 
 ### Week 3 - 13 Feb 25:
-####  Design a robotic system in ROS 2 (PC based - INB1101)
+####  Design a robotic system in ROS - part 2
 
 ---
 
 ### Week 4 - 20 Feb 25:
-#### Direct kinematics pen&paper and implementation (PC based - INB1101)
+#### Direct kinematics pen&paper and implementation 
 
 ---
 
 ### Week 5 - 27 Feb 25:
-#### Inverse kinematics pen&paper and MoveIt (Tutorial) 
+#### Inverse kinematics pen&paper and MoveIt solutions 
 
 ---
 
 ### Week 6 - 13 Mar 25:
-#### Inverse kinematics implementation (PC based)
+#### Inverse kinematics implementation
  
 
 ---
@@ -40,7 +40,7 @@
 ---
 
 ### Week 8 - 27 Mar 25:
-#### ROS path planning (existing algorithms)
+#### ROS path planning (using existing algorithms)
 
 ---
 
