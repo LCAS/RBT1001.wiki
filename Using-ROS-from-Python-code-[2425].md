@@ -1,4 +1,4 @@
-On VSCode, open the file `RBT1001/src/week1/week1/turtles_controller.py`. This is a template that is already pre-filled with some definitions and statements to make it easier to write your first ROS node.
+On VSCode, open the file `RBT1001/src/week1/turtles_controller.py`. This is a template that is already pre-filled with some definitions and statements to make it easier to write your first ROS node.
 
 ## Node definition
 A python ROS should start with a main function, such as:
@@ -26,10 +26,16 @@ class TurtlesController(Node):
         ...
 ```
 
-:arrow_forward: :technologist: Once this is launched, you will be able to see the `turtles_controller` node in the ROS network.
 
+:arrow_forward: :desktop_computer: Make sure the `turtlesim` node is running - if not, relaunch it.
+:arrow_forward: :desktop_computer: From a terminal, navigate to the location of the script (e.g. `cd src/week1`) and launch the script:
+```
+python3 turtles_controller.py
+```
 
-## Subscribing and publishing to topics
+:arrow_forward: :technologist: Once this is launched, you will be able to see the `turtles_controller` node in the ROS network - try it!
+
+## How does it work? Subscribing and publishing to topics
 ```python
 from geometry_msgs.msg import Twist
 
@@ -70,18 +76,11 @@ class TurtlesController(Node):
 ```
 
 ## Your Task
-In this last part of the workshop, you will have to implement the code to control multiple turtles in the turtlesim. The code must:
-- At the beginning, spawn 3 turtles at random <x,y> locations within the range 0 <= x/y <= 10. Each turtle should have a different pen colour.
-- Prevents the turtles from moving outside the square window, and teleport them to a random location when they reach the border. 
-  
-- Implement a control algorithm for turtle2 and turtle3, so that they will both try to chase turtle1. 
-  
-- If any turtle collides with another turtle in their back with their head, the hit turtle will be killed and re-spawned in a random location. 
+:arrow_forward: **Goal**: make the robot arm move to random joint configurations every 2 seconds.
 
-- Advertise a `/reset_controller` service that restarts the simulation and controller, i.e., clear everything and re-spawn 3 turtles at random locations. 
+If you open the script `RBT1001/src/week1/random_arm_controller.py`, you will find a template ready for you.
 
-## FAQ
-- **Q**:*How do I teleport/kill/spawn a turtle?* **R**: inspect the `turtlesim` node from a terminal...
-- **Q**:*How do I get the position of turtle2?*  **R**: create a new subscriber to listen to its pose.
-- **Q**:*How do I check the position of collisions (head or back)?* **R**: use the orientation of the turtles.
-- **Q**:*I have modified my code and saved the file, but the execution remained unchanged?* **R:** you need to run `rebuild` everytime you make a modification to a ROS file.
+
+:arrow_forward: :technologist: Identify all the `## TODO` in the code and complete as instructed to achieve the objective.
+
+:arrow_forward: :technologist: Ensuring the `mecharm` node is running, close the Joint State Publisher window from the graphical interface (otherwise it will override the `joint_state` messages of your code) and launch your `random_arm_controller`!
