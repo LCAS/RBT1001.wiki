@@ -13,8 +13,7 @@
 ### Week 2: Design a robotic system in ROS - part 1
 ##### 6 Feb 25
 0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
-1. [The ROS TF tree](https://github.com/LCAS/RBT1001/wiki/The-ROS-TF-tree-%5B2425%5D)
-2. [Introduction to URDF]()
+1. [Frame transformations in ROS](https://github.com/LCAS/RBT1001/wiki/Frame-transformations-in-ROS-%5B2425%5D)
 ---
 
 ### Week 3: Design a robotic system in ROS - part 2
