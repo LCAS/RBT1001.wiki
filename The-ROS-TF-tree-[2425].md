@@ -3,8 +3,8 @@ The tf system in ROS keeps track of multiple coordinate frames and maintains the
 ## Visualising the TF
 
 :arrow_forward: :desktop_computer: 1. Launch the visualisation of our 6 Degree of Freedom (6DOF) arm: `ros2 launch mecharm slider_control.launch.py`
-:arrow_forward: :desktop_computer: 2. Untick the `RobotModel` option on the left sidebar to remove the robot visualisation
-    ![untick](https://github.com/user-attachments/assets/93a3cb7b-8a33-42d5-bf56-e86d86f7335e)
+
+:arrow_forward: :desktop_computer: 2. Untick the `RobotModel` option on the left sidebar to remove the robot visualisation ![untick](https://github.com/user-attachments/assets/93a3cb7b-8a33-42d5-bf56-e86d86f7335e)
 
 
 You should now see a schematic 3D representation of all the robot links and their reference frames.
