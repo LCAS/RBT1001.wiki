@@ -16,6 +16,12 @@ ros2 launch mecharm slider_control.launch.py
 
 Here, the x, y, and z axes of each frame are represented by red, green, and blue lines respectively. The parent-child relationship between the coordinate frames is shown through an arrow (purple pointer tip) pointing from the child to its parent frame.
 
+
+ :arrow_forward: :desktop_computer: To study more easily single rotations between frames, you can select to display only two consecutive frames. Click on "Frames" under the "TF" tool, then select only the frames you want to visualise:
+ 
+![frames](https://github.com/user-attachments/assets/196d1657-f5c0-4eb6-958f-359f669a1025)
+
+
 ## Compute transformations between frames
 
 From a terminal window, you can visualise the computed transformations between any two frames in the TF tree. 
@@ -42,7 +48,8 @@ At time 1738847304.925373256
 
 ***
  :arrow_forward: :technologist: Now explore how translation and orientation change when you move the robot's joints. 
- :arrow_forward: :technologist: Try to echo the translation and rotation between consecutive links, such as **base - link1** and **link1 - link2**. Can you identify the rotation matrices you have seen in class?
+
+ :arrow_forward: :technologist: Try echoing the translation and rotation between consecutive links, such as **base - link1** and **link2 - link3**. Can you identify the rotation matrices you have seen in class?
 <img width="1000" alt="image" src=https://github.com/LCAS/RBT1001/assets/7307164/c68f8860-e680-4b4d-a885-9a6e7330cb45>
 
 ***
