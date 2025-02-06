@@ -53,3 +53,17 @@ At time 1738847304.925373256
 <img width="1000" alt="image" src=https://github.com/LCAS/RBT1001/assets/7307164/c68f8860-e680-4b4d-a885-9a6e7330cb45>
 
 ***
+
+## Chain of rotations
+:arrow_forward: :desktop_computer: Enable frames visualisation only for **link4** and **link5**. You will see that they have the same point of origin (i.e. there is no translation).
+
+![Screenshot from 2025-02-06 14-32-32](https://github.com/user-attachments/assets/c96abd81-7a04-4e67-a4b5-f1953a62567f)
+
+ :arrow_forward: :technologist: What is the fixed rotation between these two frames $R_4$? Around which axis?
+
+ :arrow_forward: :technologist: Write down the rotation matrix for $R_4$. Does it look like the one shown by the `ros2 run tf2_ros tf2_echo link4 link5`?
+
+ :arrow_forward: :technologist: What if we rotate `joint5` (shown as `joint5_to_joint4` in the joint state publisher)? What rotation $R_5$ does it perform?
+
+ :arrow_forward: :technologist: How can we represent the chain of rotations between $R_4$ and $R_5$? Try to compute it and check if it is correspond to the output of `ros2 run tf2_ros tf2_echo link4 link5`
+
