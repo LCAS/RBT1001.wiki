@@ -2,11 +2,12 @@ The tf system in ROS keeps track of multiple coordinate frames and maintains the
 
 ## Visualising the TF
 
-1. Launch the visualisation of our 6 Degree of Freedom (6DOF) arm: `ros2 launch mecharm slider_control.launch.py`
-2. If 
-You should now see a schematic 3D representation of all your links and their reference frames (you can disable the robot model visualisation for ease of view):
- 
-   ![Screenshot from 2024-02-05 12-10-51](https://github.com/LCAS/RBT1001/assets/7307164/5bcfaf5b-a762-4661-a055-62af72b1827b)
+:arrow_forward: :desktop_computer: 1. Launch the visualisation of our 6 Degree of Freedom (6DOF) arm: `ros2 launch mecharm slider_control.launch.py`
+:arrow_forward: :desktop_computer: 2. Untick the `RobotModel` option on the left sidebar to remove the robot visualisation
+    ![untick](https://github.com/user-attachments/assets/93a3cb7b-8a33-42d5-bf56-e86d86f7335e)
+
+
+You should now see a schematic 3D representation of all the robot links and their reference frames.
 
 Here, the x, y, and z axes of each frame are represented by red, green, and blue lines respectively. The parent-child relationship between the coordinate frames is shown through an arrow (purple pointer tip) pointing from the child to its parent frame.
 
