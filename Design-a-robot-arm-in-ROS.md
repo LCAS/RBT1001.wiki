@@ -26,7 +26,7 @@ The standard way to define a robot within the ROS ecosystem is with URDF.
 
 :information_source:  Each `<joint>` defines how links are connected to one another.
 
-## Create a simple robot with URDF
+## Define a simple robot with URDF
 
 :arrow_forward: :desktop_computer: 1. In your editor, open the file `simple_robot.urdf.xacro` inside `RBT1001/src/week3/description/urdf/`. This is an empty file for now.
 
@@ -120,3 +120,47 @@ The standard way to define a robot within the ROS ecosystem is with URDF.
 ```
    **continuous** here essentially means that it is a rotational joint.
 
+ :arrow_forward: :technologist:  Which one is the axis of rotation for the joint?
+
+## Modify the URDF
+ :arrow_forward: Let's modify the URDF to have the following 1 DOF arm and set the rotation around **$y_1$**:
+
+![image](https://github.com/user-attachments/assets/debe619f-a56c-48f2-8243-3b5796eb31f2)
+
+
+:arrow_forward: :desktop_computer: 1. First, we need to "correct" the visual geometry position as, by default most geometries have their origin in the centre of the shape (see the documentation for link above). We can modify the visual origin with:
+```xml
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0.1" rpy="0 0 0"/><!-- This way we offset the position of the box's centre-->
+      <geometry>
+        <box size="0.2 0.2 0.2"/> 
+      </geometry>
+     ...
+  </link>
+  <link name="link_1">
+    <visual>
+      <origin xyz="0 0 0.3" rpy="0 0 0"/> <!-- This way we offset the position of the cylinder's centre-->
+      <geometry>
+        <cylinder length="0.6" radius="0.1"/> 
+      </geometry>
+      ...
+  </link>
+```
+:arrow_forward: :technologist: 2. Save the file, close the `view_robot` node from the terminal (CTRL+C), and relaunch it to see what is the result!
+
+  
+:arrow_forward: :desktop_computer: 3. Now we need to act on the joint. This allows to specify the pose of the frame q1 and the axis of rotation for revolute joints.
+
+```xml
+  <joint name="base_to_link_1" type="continuous">
+    <origin xyz="0 0 0.2" rpy="${pi/2} 0 0"/> <!-- Rotate and offset the link (not its geometry) -->
+    <axis xyz="0 1 0"/> <!-- This is the axis of rotation, by default rotation is on the x axis-->
+    <parent link="base_link"/>
+    <child link="link_1"/>
+  </joint>
+```
+
+:arrow_forward: :technologist: 4. Save the file, close the `view_robot` node from the terminal (CTRL+C), and relaunch it to see what is the result!
+
+![image](https://github.com/user-attachments/assets/67b9f206-0850-4a3f-9c4a-f987c5427b61)
