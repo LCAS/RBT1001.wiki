@@ -1,6 +1,6 @@
 The following are the instructions to setup your PC so that you are ready to do the workshop tasks for this workshop. **These instructions should be repeated at every new session**, for two reasons:
-- the lab PCs are setup to delete all data and installations at every reboot
-- we update the code in this repository weekly, hence to be sure you are always working with the most up-to-date code.
+- :warning: the lab PCs are setup to delete all data and installations at every reboot
+- :warning: we update the code in this repository weekly, hence to be sure you are always working with the most up-to-date code.
 
 ## 0. Power on and boot on Linux (Pop Os) 
 Switch on your PC and select the Pop Os option when the option appears.
