@@ -132,7 +132,7 @@ The standard way to define a robot within the ROS ecosystem is with URDF.
 ```xml
   <link name="base_link">
     <visual>
-      <origin xyz="0 0 0.1" rpy="0 0 0"/><!-- This way we offset the position of the box's centre-->
+      <origin xyz="0 0 0.1" rpy="0 0 0"/><!-- !! ADD THIS to offset the position of the box's centre-->
       <geometry>
         <box size="0.2 0.2 0.2"/> 
       </geometry>
@@ -140,7 +140,7 @@ The standard way to define a robot within the ROS ecosystem is with URDF.
   </link>
   <link name="link_1">
     <visual>
-      <origin xyz="0 0 0.3" rpy="0 0 0"/> <!-- This way we offset the position of the cylinder's centre-->
+      <origin xyz="0 0 0.3" rpy="0 0 0"/> <!-- !! ADD THIS to offset the position of the cylinder's centre-->
       <geometry>
         <cylinder length="0.6" radius="0.1"/> 
       </geometry>
@@ -154,8 +154,8 @@ The standard way to define a robot within the ROS ecosystem is with URDF.
 
 ```xml
   <joint name="base_to_link_1" type="continuous">
-    <origin xyz="0 0 0.2" rpy="${pi/2} 0 0"/> <!-- Rotate and offset the link (not its geometry) -->
-    <axis xyz="0 1 0"/> <!-- This is the axis of rotation, by default rotation is on the x axis-->
+    <origin xyz="0 0 0.2" rpy="${pi/2} 0 0"/> <!-- !! ADD THIS to rotate and offset the link (not its geometry) -->
+    <axis xyz="0 1 0"/> <!-- !! ADD THIS for setting the axis of rotation. By default rotation is on the x axis-->
     <parent link="base_link"/>
     <child link="link_1"/>
   </joint>
