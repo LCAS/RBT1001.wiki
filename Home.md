@@ -18,6 +18,8 @@
 
 ### Week 3: Design a robotic system in ROS - part 2
 ##### 13 Feb 25
+0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
+1. [Designing a robot arm in ROS]()
 
 ---
 
