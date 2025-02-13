@@ -20,7 +20,7 @@
 ##### 13 Feb 25
 0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
 1. [Design a robot arm in ROS](https://github.com/LCAS/RBT1001/wiki/Design-a-robot-arm-in-ROS)
-
+2. [Analyse a 6-DOF arm definition](https://github.com/LCAS/RBT1001/wiki/Analyse-a-6%E2%80%90DOF-arm-definition)
 ---
 
 ### Week 4: Direct kinematics pen&paper and implementation 
