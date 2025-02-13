@@ -8,3 +8,5 @@
 
 
 :arrow_forward: :page_facing_up::writing_hand:  3. Take a pen and some paper, and derive all the homogeneous matrices that allow us to go from the `base` link to the `link6`.  :exclamation: Note that for each joint, potentially, you have one fixed transformation and one revolute joint transformation.
+
+![302607377-c68f8860-e680-4b4d-a885-9a6e7330cb45](https://github.com/user-attachments/assets/702a812c-c305-4015-aab2-2c96b7161d51)
