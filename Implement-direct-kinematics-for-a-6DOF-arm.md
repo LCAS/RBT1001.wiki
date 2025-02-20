@@ -3,6 +3,14 @@
 :arrow_forward: :desktop_computer: 1. In the editor, open the file `RBT1001/src/week4/direct_kinematics.py`. This is an **uncomplete** code for a *ROS Node* that computes the forward kinematics for the arm.
 
 :arrow_forward: :technologist: 2. Based on the series of homogeneous transformations that you have found in the previous task, complete the code. Find all the places where there is a `### TODO` and add your code in there.
+  - :exclamation: We will use the [Numpy (numerical python)](https://numpy.org/) library for computing the following values:
+    - cos: `np.cos(...)`
+    - sin: `np.sin(...)`
+    - pi: `np.pi(...)`
+  - :exclamation: Note that the matrix multiplication (dot product) between *numpy* matrices can be obtained using the `@` operator, e.g. 
+  ```python
+     self.HR('z', np.pi/2) @ self.HR('y', np.pi/2)
+  ```
 
 **Once you have finished it's time to test it!**
 
