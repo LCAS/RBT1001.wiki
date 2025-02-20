@@ -14,4 +14,7 @@
 
 :arrow_forward: :desktop_computer: 4. In a different terminal, launch your script: `python3 src/week4/direct_kinematics.py`
 
-:arrow_forward: :desktop_computer: 5. In an adjacent terminal, launch the ROS TF echo functionality which automatically computes the transformation: `ros2 run tf2_ros tf2_echo base link6`. :exclamation: If your transformation is correct, you should see the same matrix.
+:arrow_forward: :desktop_computer: 5. In an adjacent terminal, launch the ROS TF echo functionality which automatically computes the transformation: `ros2 run tf2_ros tf2_echo base link6`. :exclamation: If your transformation is correct, you should see the same matrix - randomize the joints positions to check if the transformation is always accurate.
+
+![image](https://github.com/user-attachments/assets/62cdc24f-a077-479d-ab21-c2617a3de1c7)
+
