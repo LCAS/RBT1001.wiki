@@ -25,7 +25,7 @@
 
 ### Week 4: Direct kinematics pen&paper and implementation 
 ##### 20 Feb 25
-
+0. [Solve direct kinematics for a 6DOF arm](https://github.com/LCAS/RBT1001/wiki/Solve-Direct-Kinematics-for-a-6-DOF-arm)
 ---
 
 ### Week 5: Inverse kinematics pen&paper and MoveIt solutions 
