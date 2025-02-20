@@ -13,3 +13,5 @@
 :exclamation: You can reduce the dimension of the reference frames by setting the "Marker Scale" to 0.5 in the left bar options under TF.
 
 :arrow_forward: :desktop_computer: 4. In a different terminal, launch your script: `python3 src/week4/direct_kinematics.py`
+
+:arrow_forward: :desktop_computer: 5. In an adjacent terminal, launch the ROS TF echo functionality which automatically computes the transformation: `ros2 run tf2_ros tf2_echo base link6`. :exclamation: If your transformation is correct, you should see the same matrix.
