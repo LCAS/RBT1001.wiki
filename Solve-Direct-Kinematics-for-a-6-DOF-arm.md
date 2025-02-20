@@ -9,4 +9,4 @@ Given the following specifications for a 6 DOF robot arm with **spherical wrist*
  <img src=https://github.com/user-attachments/assets/eb2c0373-e971-43e2-8edf-6c8318e1551a  width="800">
 
 
-from: [https://docs.elephantrobotics.com/docs/gitbook-en/2-serialproduct/2.6-mecharm_270/2.6.2.1%20%20Introduction%20of%20product%20parameters.html](https://docs.elephantrobotics.com/docs/gitbook-en/2-serialproduct/2.6-mecharm_270/2.6.2.1%20%20Introduction%20of%20product%20parameters.html)
+based on : [https://docs.elephantrobotics.com/docs/gitbook-en/2-serialproduct/2.6-mecharm_270/2.6.2.1%20%20Introduction%20of%20product%20parameters.html](https://docs.elephantrobotics.com/docs/gitbook-en/2-serialproduct/2.6-mecharm_270/2.6.2.1%20%20Introduction%20of%20product%20parameters.html)
