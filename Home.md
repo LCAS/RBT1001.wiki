@@ -27,7 +27,7 @@
 ##### 20 Feb 25
 0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
 1. [Solve direct kinematics for a 6DOF arm](https://github.com/LCAS/RBT1001/wiki/Solve-Direct-Kinematics-for-a-6-DOF-arm)
-2. [Implement direct kinematics for a 6DOF arm](https://github.com/LCAS/RBT1001/wiki/Implement-Direct-Kinematics-for-a-6-DOF-arm)
+2. [Implement direct kinematics for a 6DOF arm](https://github.com/LCAS/RBT1001/wiki/Implement-direct-kinematics-for-a-6DOF-arm)
 ---
 
 ### Week 5: Inverse kinematics pen&paper and MoveIt solutions 
