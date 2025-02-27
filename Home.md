@@ -30,14 +30,14 @@
 2. [Implement direct kinematics for a 6DOF arm](https://github.com/LCAS/RBT1001/wiki/Implement-direct-kinematics-for-a-6DOF-arm)
 ---
 
-### Week 5: Inverse kinematics pen&paper and MoveIt solutions 
+### Week 5: Inverse kinematics pen&paper solutions
 ##### 27 Feb 25
 
 ---
 *NO SESSION - Enhancement week: 6 Mar 25*
 
 ---
-### Week 6: Inverse kinematics implementation
+### Week 6: Inverse kinematics: MoveIt solutions and bespoke implementation
 ##### 13 Mar 25
  
 ---
