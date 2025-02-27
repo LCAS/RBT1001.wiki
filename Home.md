@@ -34,7 +34,7 @@
 ##### 27 Feb 25
 
 1. [Solve inverse kinematics for a planar arm](https://github.com/LCAS/RBT1001/wiki/Solve-inverse-kinematics-for-a-planar-arm)
-2. [Solve inverse kinematics for 6DOF arm]()
+2. [Solve inverse kinematics for 6DOF arm](https://github.com/LCAS/RBT1001/wiki/Solve-inverse-kinematics-for-6DOF-arm)
 ---
 *NO SESSION - Enhancement week: 6 Mar 25*
 
