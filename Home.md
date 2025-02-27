@@ -34,7 +34,8 @@
 ##### 27 Feb 25
 
 1. [Solve inverse problem for a series of rotations]()
-2. [Implement direct kinematics for a 6DOF arm](https://github.com/LCAS/RBT1001/wiki/Implement-direct-kinematics-for-a-6DOF-arm)
+2. [Solve inverse kinematics for a planar arm]()
+3. [Solve inverse kinematics for 6DOF arm]()
 ---
 *NO SESSION - Enhancement week: 6 Mar 25*
 
