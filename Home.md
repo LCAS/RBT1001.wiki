@@ -35,6 +35,8 @@
 
 1. [Solve inverse kinematics for a planar arm](https://github.com/LCAS/RBT1001/wiki/Solve-inverse-kinematics-for-a-planar-arm)
 2. [Solve inverse kinematics for 6DOF arm](https://github.com/LCAS/RBT1001/wiki/Solve-inverse-kinematics-for-6DOF-arm)
+
+:information_source: [Trigonometric Identities Cheatsheet](https://github.com/LCAS/RBT1001/wiki/Trigonometric-Identities-Cheatsheet)
 ---
 *NO SESSION - Enhancement week: 6 Mar 25*
 
