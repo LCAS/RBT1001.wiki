@@ -33,6 +33,8 @@
 ### Week 5: Inverse kinematics pen&paper solutions
 ##### 27 Feb 25
 
+1. [Solve inverse problem for a series of rotations]()
+2. [Implement direct kinematics for a 6DOF arm](https://github.com/LCAS/RBT1001/wiki/Implement-direct-kinematics-for-a-6DOF-arm)
 ---
 *NO SESSION - Enhancement week: 6 Mar 25*
 
