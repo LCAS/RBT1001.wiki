@@ -30,7 +30,7 @@
 2. [Implement direct kinematics for a 6DOF arm](https://github.com/LCAS/RBT1001/wiki/Implement-direct-kinematics-for-a-6DOF-arm)
 ---
 
-### Week 5: Inverse kinematics pen&paper solutions
+### Week 5: Inverse kinematics pen&paper
 ##### 27 Feb 25
 
 1. [Solve inverse kinematics for a planar arm](https://github.com/LCAS/RBT1001/wiki/Solve-inverse-kinematics-for-a-planar-arm)
