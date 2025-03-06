@@ -38,6 +38,8 @@
 
 :information_source: [Trigonometric Identities Cheatsheet](https://github.com/LCAS/RBT1001/wiki/Trigonometric-Identities-Cheatsheet)
 
+:heavy_check_mark:  [Solutions](https://github.com/user-attachments/files/19104841/Week.5.tutorial.-.inverse.kinematics.pdf)
+
 ---
 *NO SESSION - Enhancement week: 6 Mar 25*
 
