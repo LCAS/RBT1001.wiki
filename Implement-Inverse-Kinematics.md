@@ -7,3 +7,6 @@ We can derive the following homogeneous transformations:
 $T_{0123} =$ 
 ![image](https://github.com/user-attachments/assets/6bbfedf1-2f66-4e84-b06a-1206f7e870a1)
 
+
+$R456 =$
+![image](https://github.com/user-attachments/assets/baf309f6-c77d-40c9-89f6-a6bfc71ebd11)
