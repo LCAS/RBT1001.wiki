@@ -46,6 +46,11 @@
 ---
 ### Week 6: Inverse kinematics: MoveIt solutions and bespoke implementation
 ##### 13 Mar 25
+
+0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
+1. [Inverse Kinematics with Moveit!](https://github.com/LCAS/RBT1001/wiki/Inverse-Kinematics-with-Moveit!)
+2. [Inverse Kinematics implementation]()
+
  
 ---
 
