@@ -10,3 +10,6 @@ $T_{0123} =$
 
 $R_{456} =$
 ![image](https://github.com/user-attachments/assets/baf309f6-c77d-40c9-89f6-a6bfc71ebd11)
+
+
+:arrow_forward: :technologist: Use the above information to find the angles of the robot joints using the approaches seen in the previous weeks (lectures and workshop materials are going to be useful!). 
