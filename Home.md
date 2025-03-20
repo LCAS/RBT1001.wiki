@@ -54,9 +54,12 @@
  
 ---
 
-### Week 7: Differential kinematics
+### Week 7: Continuation of Inverse Kinematics Implementation & Differential kinematics
 ##### 20 Mar 25
 
+0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
+1. [Inverse Kinematics implementation](https://github.com/LCAS/RBT1001/wiki/Implement-Inverse-Kinematics-Part-2)
+2. [Differential Kinematics]()
 ---
 
 ### Week 8: ROS path planning (using existing algorithms)
