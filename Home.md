@@ -62,8 +62,17 @@
 2. [Differential Kinematics](https://github.com/LCAS/RBT1001/wiki/Differential-Kinematics)
 ---
 
-### Week 8: ROS path planning (using existing algorithms)
+### Week 8: Trajectory Planning
 ##### 27 Mar 25
+
+0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
+1. [Path planning]()
+2. [Trajectory planning]()
+
+[//]: # (For 1. create a script that gives cartesian points, calls IK and plots them)
+[//]: # (For 1. create a script that gives joint confs, calls FK and plots them)
+[//]: # (For 2. find the jacobian of mecharm and give it to them. They'll need to figure out the rest)
+
 
 ---
 
