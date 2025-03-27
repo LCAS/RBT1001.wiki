@@ -67,7 +67,7 @@
 
 0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
 1. [Path planning](https://github.com/LCAS/RBT1001/wiki/Path-Planning)
-2. [Trajectory planning]()
+2. [Trajectory planning](https://github.com/LCAS/RBT1001/wiki/Trajectory-Planning)
 
 [//]: # (For 1. create a script that gives cartesian points, calls IK and plots them)
 [//]: # (For 1. create a script that gives joint confs, calls FK and plots them)
