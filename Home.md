@@ -76,12 +76,12 @@
 
 ---
 
-### Week 9: Support for final project
+### Week 9: Trajectory Planning - part 2 
 ##### 3 Apr 25
 
 ---
 
-### Week 10: Trajectory planning
+### Week 10: Support for final project
 ##### 10 Apr 25
 
 ---
