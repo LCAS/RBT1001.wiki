@@ -81,7 +81,7 @@
 
 ---
 
-### Week 10: Support for final project
+### Week 10: Simulation with Gazebo
 ##### 10 Apr 25
 
 ---
