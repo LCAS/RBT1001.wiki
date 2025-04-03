@@ -21,7 +21,7 @@ p(t)=\begin{cases}
      \end{cases}
 ```
 
-4. :arrow_forward: :technologist: Now, let's add a fourth waypoint at the end of our `waypoints` list equal to `[0.1, 0.1, 0.0]`; i.e. equal to the first point so that we generate a circular motion and our robot's end-effector returns back to the original position. **NOTE: that in this case $\dot{p}_{max} < \frac{p_f - p_0}{t_f}$ which means that we cannot reach the goal in the given time within the velocity limits**, therefore **we need to adjusting the time** for computing the last segment.
+4. :arrow_forward: :technologist: Now let's add a fourth waypoint at the end of our `waypoints` list equal to `[0.1, 0.1, 0.0]`, i.e. equal to the first point, so that we generate a circular motion and our robot's end-effector returns back to the original position. **NOTE: that in this case $\dot{p}_{max} < \frac{p_f - p_0}{t_f}$ which means that we cannot reach the goal in the given time within the velocity limits**, therefore **we need to adjusting the time** for computing the last segment.
     
     a. :arrow_forward: Can you come up with an equation that computes the time needed to reach the final position with trapezoidal velocity and the given $\dot{p}_{max}$?
     
