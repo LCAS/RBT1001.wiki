@@ -81,7 +81,7 @@
 
 ---
 
-### Week 10: Simulation with Gazebo
+### Week 10: Simulation with Gazebo and simple arm control
 ##### 10 Apr 25
 
 ---
