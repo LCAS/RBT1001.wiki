@@ -9,10 +9,10 @@ In this task, you will implement a trajectory planning algorithm between a serie
 
 3. :arrow_forward: :technologist: Go to the function `generate_trapezoidal_segment` and complete the missing parts of the code (i.e. the parts with `## TODO`). 
     
-    a. :information_source: : Remember that if $\dot{p}_{max} \geq 2\cdot \frac{p_f-p_0}{t_f}$ you need to use a triangular profile instead.
+    a. :information_source: Remember that if $\dot{p}_{max} \geq 2\cdot \frac{p_f-p_0}{t_f}$ you need to use a triangular profile instead.
 
     
-    b. :information_source: : Remember the trajectory is split into 3 segments as follows:
+    b. :information_source: Remember the trajectory is split into 3 segments as follows:
 ```math
 p(t)=\begin{cases}
             p_0 + \frac{1}{2} \ddot{p}_{max} t^2, & \text{if}\;\; t \leq t_b\\
@@ -20,9 +20,14 @@ p(t)=\begin{cases}
             p_f - \frac{1}{2} \ddot{p}_{max} (t_f -t)^2, & \text{if}\;\; t_f - t_b < t \leq t_f 
      \end{cases}
 ```
+    c. :information_source: To make debugging easier, you can start with only two points (i.e. temporarily removing the third waypoint).
 
 4. :arrow_forward: :technologist: Now let's add a fourth waypoint at the end of our `waypoints` list equal to `[0.1, 0.1, 0.0]`, i.e. equal to the first point, so that we generate a circular motion and our robot's end-effector returns back to the original position. **NOTE: that in this case $\dot{p}_{max} < \frac{p_f - p_0}{t_f}$ which means that we cannot reach the goal in the given time within the velocity limits**, therefore **we need to adjusting the time** for computing the last segment.
     
     a. :arrow_forward: Can you come up with an equation that computes the time needed to reach the final position with trapezoidal velocity and the given $\dot{p}_{max}$?
     
     b.  :arrow_forward: Modify the `generate_trapezoidal_segment` function to correctly handle this case updating $t_f$ when needed.
+
+
+ :arrow_forward: If you have done everything correctly, at the end you will be generating a plot like the following:
+![image](https://github.com/user-attachments/assets/29550967-aba0-473b-b4c9-dc5752eb07a0)
