@@ -30,7 +30,7 @@ In this task, you will implement a trajectory planning algorithm between a serie
     b.  :arrow_forward: Modify the `generate_trapezoidal_segment` function to correctly handle this case updating $t_f$ when needed.
 
 
- :arrow_forward: If you have done everything correctly, at the end you will be generating a plot like the following:
-  ![image](https://github.com/user-attachments/assets/29550967-aba0-473b-b4c9-dc5752eb07a0)
+     :arrow_forward: If you have done everything correctly, at the end you will be generating a plot like the following:
+    ![image](https://github.com/user-attachments/assets/29550967-aba0-473b-b4c9-dc5752eb07a0)
 
 4. :arrow_forward: :technologist: Modify the code to also compute and plot the acceleration for each segment of the trajectories.  
