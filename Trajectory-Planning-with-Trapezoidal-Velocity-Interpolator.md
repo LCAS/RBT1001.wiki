@@ -5,6 +5,6 @@ In this task, you will implement a trajectory planning algorithm between a serie
 
 
 1. :arrow_forward: :technologist: Open the script `week9/trapezoidal_trajectory.py` and go to the function `plan_cartesian_trajectory(self)` which contains a template for solving the task.
-2. :arrow_forward: :mag_right: explore how the function is already implemented. It defines the cartesian points `waypoint`, a maximum velocity `pdmax` and the time for completing each segment of the trajectory `time`.  It then calls the function `generate_trapezoidal_segment` for each dimension (X, Y and Z) and each pair of points in order to generate the wanted trajectories.
+2. :arrow_forward: :mag_right: explore how the function is already implemented. It defines the cartesian points `waypoint`, a maximum velocity `pdmax` and the time for completing each segment of the trajectory `time`.  It then calls the function `generate_trapezoidal_segment` for each dimension (X, Y and Z) and each pair of points in order to generate the wanted trajectories. Finally, it plots all the generated position and velocity profiles.
 
 2. :arrow_forward: :technologist: Go to the function `generate_trapezoidal_segment` and complete the missing parts of the code (`## TODO`). 
