@@ -78,7 +78,8 @@
 
 ### Week 9: Trajectory Planning - part 2 
 ##### 3 Apr 25
-
+0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
+1. [Trajectory planning with Trapezoidal Velocity Interpolator](https://github.com/LCAS/RBT1001/wiki/Trajectory-Planning-with-Trapezoidal-Velocity-Interpolator)
 ---
 
 ### Week 10: Simulation with Gazebo and simple arm control
