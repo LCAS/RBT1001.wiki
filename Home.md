@@ -82,8 +82,12 @@
 1. [Trajectory planning with Trapezoidal Velocity Interpolator](https://github.com/LCAS/RBT1001/wiki/Trajectory-Planning-with-Trapezoidal-Velocity-Interpolator)
 ---
 
-### Week 10: Simulation with Gazebo and simple arm control
+### Week 10: Simulation with Gazebo and Trajectory Planning continuation
 ##### 10 Apr 25
+
+0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
+1. [Simulation with Gazebo](https://github.com/LCAS/RBT1001/wiki/Simulation-with-Gazebo)
+2. *Complete tasks in week 8 and 9*
 
 ---
 *NO SESSIONS - Easter break: 17 & 24 Apr 25*
