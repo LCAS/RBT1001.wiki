@@ -1,0 +1,1 @@
+From a terminal, launch `ros2 launch mecharm_moveit_config gazebo2.launch.py`
