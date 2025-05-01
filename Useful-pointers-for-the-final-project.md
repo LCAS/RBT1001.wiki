@@ -1,3 +1,10 @@
+### Modifying the 6DOF robot definition 
+You can do so by editing the urdf definition of the robot we have been using during these workshops. For example this can be helpful if you want to add a gripper. 
+
+You can open and edit the robot definition in `/mecharm_description/urdf/mecharm_270_m5.urdf`.
+
+If you modify it and relaunch the simulation you should see the effects of your changes.
+
 ### Modifying the simulation world in which the robot is spawned in
 You can do this by changing the launch command of the robot simulation. By default the robot is spawned in the world `mecharm_gazebo/worlds/pick_and_place_demo.world`. You can for example spawn the robot in a home simulation (`mecharm_gazebo/worlds/house.world`):
 ```bash
