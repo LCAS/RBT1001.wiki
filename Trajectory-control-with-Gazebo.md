@@ -1,0 +1,1 @@
+In this workshop, you will learn how to move a simulated robot by sending a timed path (i.e. a trajectory) like the ones you computed in the previous workshops.
