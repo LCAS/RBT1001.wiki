@@ -16,7 +16,9 @@ In this workshop, you will learn how to move a simulated robot by sending a time
   Edit the `JOINT_WAYPOINTS` list to specify direct joint angles.
 
 - **Switch Modes:**  
-  Set `USE_CARTESIAN = True` to use Cartesian waypoints, or `False` to use joint waypoints.
+  Set `USE_CARTESIAN = True` to use Cartesian waypoints, or `False` to use joint waypoints. 
+  - When it is set to `False`, the script will send the joint trajectory as specified in the `JOINT_WAYPOINTS` variable.
+  - When is it set to `True`, it will take the cartesian points in `CARTESIAN_WAYPOINTS`, create trapezoidal trajectories between each pair of points, compute the inverse kinematics to obtain a joint trajectory, and send the joint trajectory to the robot. 
 
 ### B. Trajectory Parameters
 
