@@ -97,7 +97,7 @@
 ##### 1 May 25
 0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
 1. [Trajectory control with Gazebo](https://github.com/LCAS/RBT1001/wiki/Trajectory-control-with-Gazebo)
-
+2. :star: [Useful pointers for the final project](https://github.com/LCAS/RBT1001/wiki/Useful-pointers-for-the-final-project)
 ---
 
 ### Week 12: Support for final project
