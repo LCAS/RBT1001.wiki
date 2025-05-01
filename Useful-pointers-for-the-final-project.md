@@ -5,9 +5,11 @@ ros2 launch mecharm_moveit_config gazebo2.launch.py world_file:=house.world
 ```
 
 ### Modifying the world file
-Once you have identified the world configuration file, for example the `mecharm_gazebo/worlds/pick_and_place_demo.world`, you can open it with your editor and  change the objects present in it and other features. For example, you can change the pose, scale, colours etc. More details are available online, such as at: https://gazebosim.org/docs/latest/sdf_worlds/
+Once you have identified the world configuration file, for example the `mecharm_gazebo/worlds/pick_and_place_demo.world`, you can open it with your editor and  change the objects present in it and other features. For example, you can change the pose, scale, colours, gravity etc. More details are available online, such as at: https://gazebosim.org/docs/latest/sdf_worlds/
 
 A list of objects is available in the folder `mecharm_gazebo/models`, and you can download more models to integrate online (such as from https://app.gazebosim.org/dashboard)
+
+You can also modify the scale and other properties of each object by modifying the object SDF file, for example you can modify properties of the brown table by editing the file `/mecharm_gazebo/models/brown_table/model.sdf`
 
 
 ### Modifying the position the robot is spawned in
