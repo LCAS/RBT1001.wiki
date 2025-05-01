@@ -1,0 +1,18 @@
+### Modifying the simulation world in which the robot is spawned in
+You can do this by changing the launch command of the robot simulation. By default the robot is spawned in the world `mecharm_gazebo/worlds/pick_and_place_demo.world`. You can for example spawn the robot in a home simulation (`mecharm_gazebo/worlds/house.world`):
+```bash
+ros2 launch mecharm_moveit_config gazebo2.launch.py world_file:=house.world
+```
+
+### Modifying the world file
+Once you have identified the world configuration file, for example the `mecharm_gazebo/worlds/pick_and_place_demo.world`, you can open it with your editor and  change the objects present in it and other features. For example, you can change the pose, scale, colours etc. More details are available online, such as at: https://gazebosim.org/docs/latest/sdf_worlds/
+
+A list of objects is available in the folder `mecharm_gazebo/models`, and you can download more models to integrate online (such as from https://app.gazebosim.org/dashboard)
+
+
+### Modifying the position the robot is spawned in
+
+You can do this by changing the launch command of the robot simulation. By default the robot is spawned at position <0,0,0> (X,Y,Z) and with orientation <0,0,0> (roll, pitch, yaw). You can for example set the robot at position <4,4,0> and orientation <0,0,2> with the following launch command:
+```bash
+ros2 launch mecharm_moveit_config gazebo2.launch.py x:=4 y:=4 yaw:=2
+```
