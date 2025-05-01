@@ -24,8 +24,12 @@ In this workshop, you will learn how to move a simulated robot by sending a time
 
 - Adjust `MAX_CARTESIAN_VELOCITY`, `SEGMENT_TIME`, and `TICKS_PER_SEGMENT` to see how they affect the trajectory.
 - Observe the console output for feedback on trajectory execution.
+- Observe the function `execute_joint_trajectory`, particularly lines 131-136, where it fills the trajectory message with the positions, velocities and times. Note that the velocities are always set to zero in this case, which is essentially asking the controller to stop at each point.
 
 
 ## 3. Work on your final assessment
 
 :arrow_forward: You can reuse this code as a template for the implementation in your assessment. Depending on your chosen robot the inverse kinematics will be different, and depending on the task you will need to setup the appropriate trajectory parameters and positions.
+
+
+:arrow_forward: Despite the provided code always stops at any joint position in the trajectory (velocity is set to zero), for your assessment you could use the jacobian to convert cartesian velocities from the trapezoidal trajectory into joint velocities in each intermediate point.
