@@ -24,6 +24,6 @@ In this workshop, you will learn how to move a simulated robot by sending a time
 - Observe the console output for feedback on trajectory execution.
 
 
-## 3. Work on your assessment
+## 3. Work on your final assessment
 
 :arrow_forward: You can reuse this code as a template for the implementation in your assessment. Depending on your chosen robot the inverse kinematics will be different, and depending on the task you will need to setup the appropriate trajectory parameters and positions.
