@@ -93,11 +93,13 @@
 *NO SESSIONS - Easter break: 17 & 24 Apr 25*
 
 ---
-### Week 11: Support for final project
+### Week 11: Trajectory control with Gazebo
 ##### 1 May 25
+0. [Setup your workstation](https://github.com/LCAS/RBT1001/wiki/Setup-your-workstation-%5B2425%5D)
+1. [Trajectory control with Gazebo](https://github.com/LCAS/RBT1001/wiki/Trajectory-control-with-Gazebo)
 
 ---
 
-### Week 12: Mobile robotics in ROS (LIMO robot)
+### Week 12: Support for final project
 ##### 8 May 25
 
