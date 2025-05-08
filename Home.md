@@ -102,4 +102,4 @@
 
 ### Week 12: Support for final project
 ##### 8 May 25
-
+ :star: [Some useful pointers for the final project](https://github.com/LCAS/RBT1001/wiki/Useful-pointers-for-the-final-project)
