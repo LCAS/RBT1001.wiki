@@ -5,9 +5,9 @@ You can open and edit the robot definition in `/mecharm_description/urdf/mecharm
 
 If you modify it and relaunch the simulation you should see the effects of your changes.
 
-### Adding a basic shape for a robot link (such as end effector)
+### Adding a shape for a robot link (such as end effector)
 
-You can find examples of integrating basic shapes such as `box` or `cylinder` at: https://wiki.ros.org/urdf/XML/link
+You can find examples of integrating basic shapes such as `box` or `cylinder`, or a 3D mesh model, at: https://wiki.ros.org/urdf/XML/link
 
 ### Modifying the simulation world in which the robot is spawned in
 You can do this by changing the launch command of the robot simulation. By default the robot is spawned in the world `mecharm_gazebo/worlds/pick_and_place_demo.world`. You can for example spawn the robot in a home simulation (`mecharm_gazebo/worlds/house.world`):
