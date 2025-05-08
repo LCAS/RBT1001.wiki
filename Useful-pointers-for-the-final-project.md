@@ -29,4 +29,4 @@ ros2 launch mecharm_moveit_config gazebo2.launch.py x:=4 y:=4 yaw:=2
 ### Developing inside a Container while OFFLINE
 1. You initially need to have an active internet connection and launch the devcontainer. This will download the images required and all the installations.
 2. Set the argument `“remote.SSH.localServerDownload”: “always”` in your VSCode settings.
-3. Now, if you disconnect your computer from the internet, you should be able to relaunch the devcontainer by re-using the downloaded server.
+3. Now, if you disconnect your computer from the internet, you can simply re-open the devcontainer and this will by re-using the downloaded server.
