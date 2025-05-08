@@ -25,7 +25,7 @@ You can do this by changing the launch command of the robot simulation. By defau
 ```bash
 ros2 launch mecharm_moveit_config gazebo2.launch.py x:=4 y:=4 yaw:=2
 ```
-Otherwise, you can make the change permanent by modifying the default values inside in https://github.com/LCAS/RBT1001/blob/f2395e980ac6e7ad392c3e0da3222438c9f147b7/src/mecharm_moveit_config/launch/gazebo2.launch.py#L136-L164
+Otherwise, you can make the changes permanent by modifying the default values inside in https://github.com/LCAS/RBT1001/blob/f2395e980ac6e7ad392c3e0da3222438c9f147b7/src/mecharm_moveit_config/launch/gazebo2.launch.py#L136-L164
 
 ### Developing inside a Container while OFFLINE
 1. You initially need to have an active internet connection and launch the devcontainer. This will download the images required and all the installations.
